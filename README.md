@@ -2,8 +2,9 @@
 
 Ejercicio de la clase 2. Se extraen datos de dos fuentes que no vienen listas
 para analizar —reportes de la Defensoría del Pueblo escaneados como imagen y
-señales de radio en vivo— y se resumen en un informe de dos páginas:
-[`informe/informe.docx`](informe/informe.docx).
+señales de radio en vivo— y se resumen en un informe de dos páginas,
+[`informe/informe.docx`](informe/informe.docx), y en una presentación de
+cuatro diapositivas, [`presentacion/presentacion.pptx`](presentacion/presentacion.pptx).
 
 **Pregunta:** ¿cuántos muertos y heridos dejaron los conflictos sociales
 registrados por la Defensoría entre agosto de 2025 y julio de 2026, en qué
@@ -48,6 +49,7 @@ scripts/
   transcribir_audios.py Whisper -> datos/transcripciones/ (no se suben)
   armar_radios.py      anotaciones + transcripciones -> datos/radios.csv y radios_otros.csv
   generar_informe.py   CSV -> informe/informe.docx
+  generar_presentacion.py CSV y OCR -> presentacion/presentacion.pptx
 datos/
   cuadro_*.csv         un CSV por cuadro que se repite los 10 meses (columna mes)
   cuadros_por_pdf.csv  qué cuadro está en qué reporte y página
@@ -58,6 +60,10 @@ datos/
   radios_otros.csv     música, publicidad y ruido, marcados aparte
   ocr/                 texto de cada página, renglón por renglón, con coordenadas
 informe/informe.docx   informe de dos páginas
+presentacion/
+  presentacion.pptx    4 diapositivas: pregunta, tabla, hallazgo y un error encontrado al verificar
+  fuente/              la misma presentación hecha como artifact de Claude (deck.json, deck.css
+                       y el HTML de cada diapositiva)
 ```
 
 No se suben (ver `.gitignore`): los PDFs, los audios, el entorno de Python y
@@ -82,6 +88,7 @@ Copia los PDFs en `insumos-clase2/pdfs-escaneados/` y corre, en orden:
 .venv\Scripts\python.exe scripts\transcribir_audios.py      # ~3 min
 .venv\Scripts\python.exe scripts\armar_radios.py
 .venv\Scripts\python.exe scripts\generar_informe.py
+.venv\Scripts\python.exe scripts\generar_presentacion.py
 ```
 
 La grabación capta lo que suena en ese momento, así que otra corrida tendrá
@@ -110,5 +117,21 @@ otro audio; hay que volver a clasificar los tramos en
 - **Técnicos.** Paddle 3.3 falla en CPU con oneDNN activado (se desactiva);
   faster-whisper 1.2.1 no es compatible con PyAV 19 al leer audio (el audio se
   decodifica aparte); una grabación AAC trajo un trozo dañado que se salta.
+
+## Presentación
+
+[`presentacion/presentacion.pptx`](presentacion/presentacion.pptx) resume el
+trabajo en cuatro diapositivas, con las cifras calculadas desde los CSV:
+
+1. **La pregunta** y las dos fuentes.
+2. **Tabla** de muertos y heridos por mes: 4 muertos, 149 heridos y 96 heridos
+   PNP/FFAA en 10 reportes.
+3. **Hallazgo:** el 86 % de los heridos (128 de 149) viene de la crisis
+   política de octubre de 2025; 94 de ellos eran policías o militares.
+4. **Un error encontrado al verificar:** en el reporte de agosto de 2025 el OCR
+   leyó dos guiones como «4» y «a». Se detectó por la confianza del OCR
+   (0,26 y 0,21), por el tamaño de la caja (13 y 12 px frente a 21–23 px de un
+   dígito) y se confirmó contra la imagen. Sin corregirlo, setiembre de 2024
+   tendría 4 muertos en vez de 0.
 
 Autor: Julio Villavicencio Vásquez.

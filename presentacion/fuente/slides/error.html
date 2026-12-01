@@ -1,0 +1,16 @@
+<section id="error" data-transition="fade">
+<p class="eyebrow">Un error encontrado al verificar</p>
+<h2 class="titulo">El OCR leyó los guiones como números</h2>
+<table class="lectura">
+<tr class="encabezado"><th style="width:16%">Cuadro 23, reporte ago-25</th><th>Ago</th><th>Set</th><th>Oct</th><th>Nov</th><th>Dic</th><th>Ene</th><th>Feb</th><th>Mar</th><th>Abr</th><th>May</th><th>Jun</th><th>Jul</th><th>Ago</th></tr>
+<tr class="ocr"><td>Leyó el OCR</td><td>1</td><td>4</td><td></td><td></td><td></td><td>a</td><td>-</td><td></td><td></td><td>-</td><td>-</td><td>1</td><td></td></tr>
+<tr class="pdf"><td>Dice el PDF</td><td>1</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>1</td><td>-</td></tr>
+</table>
+<div class="pasos">
+<div class="paso entra" style="--i:0"><h3>1. Confianza baja</h3><p>El OCR leyó «4» con 0,26 y «a» con 0,21 de confianza; un número bien leído supera 0,99.</p></div>
+<div class="paso entra" style="--i:1"><h3>2. Tamaño de guion</h3><p>Sus cajas miden 13 y 12 px de alto; los dígitos de esa fila miden 21 a 23 px.</p></div>
+<div class="paso entra" style="--i:2"><h3>3. Contra la imagen</h3><p>Lo comparé con el PDF: era «-», cero. Quedó en datos/correcciones.csv.</p></div>
+</div>
+<p class="pie">Sin la corrección, setiembre de 2024 tendría 4 muertos en vez de 0. La regla (confianza &lt; 0,5 o caja de guion = 0) se aplica ahora a todos los cuadros y deja un aviso.</p>
+<aside>Muertos en conflictos sociales, serie de 13 meses del reporte de agosto de 2025. En los cuadros los ceros se imprimen como un guion tenue. El OCR no vio algunos y leyó otros como «4» o «a». Lo detecté por la confianza del OCR y por el tamaño de la caja, y lo confirmé contra la imagen del PDF.</aside>
+</section>
