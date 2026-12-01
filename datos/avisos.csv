@@ -1,0 +1,41 @@
+﻿mes,cuadro,cuadro_n,pagina,aviso
+2026-03,actuaciones_defensoriales_en_conflictos_sociales_segun_tipo,26,5,"columna 'Cantidad': las filas suman 284, pero TOTAL dice 292"
+2026-03,actuaciones_defensoriales_en_conflictos_sociales_segun_tipo,26,5,"no trae las filas ['Entrevistas con actores / reuniones / talleres de', 'trabajo. Alertas tempranas.', 'Amicus curiae.', 'Intermediación', 'Interposiciones de buenos oficios.', 'Participaciones en mesas de diálogo.'], que sí aparecen en la mayoría de meses"
+2026-07,actuaciones_defensoriales_en_conflictos_sociales_segun_tipo,24,5,"columna 'Cantidad': las filas suman 454, pero TOTAL dice 234"
+2026-05,conflictos_sociales_nuevos_registrados_por_mes,8,2,"2026-05 no coincide entre reportes (reporte 2026-05: 8, reporte 2026-06: 8, reporte 2026-07: 4)"
+2026-06,conflictos_sociales_nuevos_registrados_por_mes,8,2,"2026-05 no coincide entre reportes (reporte 2026-05: 8, reporte 2026-06: 8, reporte 2026-07: 4)"
+2026-07,conflictos_sociales_nuevos_registrados_por_mes,8,2,"2026-05 no coincide entre reportes (reporte 2026-05: 8, reporte 2026-06: 8, reporte 2026-07: 4)"
+2025-08,conflictos_sociales_por_autoridad_competente_segun_tipo,7,2,columnas en otro orden que en los demás meses; se alinearon por nombre
+2025-09,conflictos_sociales_por_autoridad_competente_segun_tipo,7,2,columnas en otro orden que en los demás meses; se alinearon por nombre
+2025-10,conflictos_sociales_por_autoridad_competente_segun_tipo,7,2,columnas en otro orden que en los demás meses; se alinearon por nombre
+2025-12,conflictos_sociales_por_autoridad_competente_segun_tipo,7,2,columnas en otro orden que en los demás meses; se alinearon por nombre
+2026-07,conflictos_sociales_por_autoridad_competente_segun_tipo,7,2,columna leída como '96'; se toma como '%'
+2026-02,conflictos_sociales_por_estado_segun_region,3,1,fila leída como 'Multiregional'; se escribe 'Multirregional' como en los demás meses
+2026-04,conflictos_sociales_por_estado_segun_region,3,1,"no trae las filas ['Callao'], que sí aparecen en la mayoría de meses"
+2026-05,conflictos_sociales_por_estado_segun_region,3,1,"no trae las filas ['Callao'], que sí aparecen en la mayoría de meses"
+2026-06,conflictos_sociales_por_estado_segun_region,3,1,"no trae las filas ['Callao'], que sí aparecen en la mayoría de meses"
+2026-07,conflictos_sociales_por_estado_segun_region,3,1,"no trae las filas ['Callao'], que sí aparecen en la mayoría de meses"
+2026-07,conflictos_sociales_segun_tipo,13,3,columna leída como '%/%'; se toma como '%'
+2026-05,conflictos_socioambientales_registrados_por_mes,16,4,no se encontró dónde empiezan los datos
+2025-08,conflictos_socioambientales_segun_actividad,17,4,"columna 'Conteo': las filas suman 100, pero TOTAL dice 98"
+2025-09,heridos_en_conflictos_sociales,22,5,"2025-09 no coincide entre reportes (reporte 2025-09: 1, reporte 2025-10: 0, reporte 2025-12: 0, reporte 2026-02: 0, reporte 2026-03: 0, reporte 2026-04: 0, reporte 2026-05: 0, reporte 2026-07: 0)"
+2025-10,heridos_en_conflictos_sociales,22,5,"2025-09 no coincide entre reportes (reporte 2025-09: 1, reporte 2025-10: 0, reporte 2025-12: 0, reporte 2026-02: 0, reporte 2026-03: 0, reporte 2026-04: 0, reporte 2026-05: 0, reporte 2026-07: 0)"
+2025-12,heridos_en_conflictos_sociales,22,5,"2025-09 no coincide entre reportes (reporte 2025-09: 1, reporte 2025-10: 0, reporte 2025-12: 0, reporte 2026-02: 0, reporte 2026-03: 0, reporte 2026-04: 0, reporte 2026-05: 0, reporte 2026-07: 0)"
+2026-02,heridos_en_conflictos_sociales,24,5,"2025-09 no coincide entre reportes (reporte 2025-09: 1, reporte 2025-10: 0, reporte 2025-12: 0, reporte 2026-02: 0, reporte 2026-03: 0, reporte 2026-04: 0, reporte 2026-05: 0, reporte 2026-07: 0)"
+2026-03,heridos_en_conflictos_sociales,24,5,"2025-09 no coincide entre reportes (reporte 2025-09: 1, reporte 2025-10: 0, reporte 2025-12: 0, reporte 2026-02: 0, reporte 2026-03: 0, reporte 2026-04: 0, reporte 2026-05: 0, reporte 2026-07: 0)"
+2026-03,heridos_en_conflictos_sociales,24,5,"la serie dice 0 para 2026-03, pero el cuadro 23 (muertos y/o heridos) dice Heridos Total = 2"
+2026-04,heridos_en_conflictos_sociales,22,5,"2025-09 no coincide entre reportes (reporte 2025-09: 1, reporte 2025-10: 0, reporte 2025-12: 0, reporte 2026-02: 0, reporte 2026-03: 0, reporte 2026-04: 0, reporte 2026-05: 0, reporte 2026-07: 0)"
+2026-05,heridos_en_conflictos_sociales,22,5,"2025-09 no coincide entre reportes (reporte 2025-09: 1, reporte 2025-10: 0, reporte 2025-12: 0, reporte 2026-02: 0, reporte 2026-03: 0, reporte 2026-04: 0, reporte 2026-05: 0, reporte 2026-07: 0)"
+2026-06,heridos_en_conflictos_sociales,21,5,el reporte no trae esta serie; 2026-06 = 0 se tomó de Heridos Total en el cuadro 21 (muertos y/o heridos)
+2026-07,heridos_en_conflictos_sociales,22,5,"2025-09 no coincide entre reportes (reporte 2025-09: 1, reporte 2025-10: 0, reporte 2025-12: 0, reporte 2026-02: 0, reporte 2026-03: 0, reporte 2026-04: 0, reporte 2026-05: 0, reporte 2026-07: 0)"
+2026-07,heridos_en_conflictos_sociales,22,5,"la serie dice 7 para 2026-07, pero el cuadro 21 (muertos y/o heridos) dice Heridos Total = 0"
+2025-08,muertos_en_conflictos_sociales,23,5,"Set: se leyó '4' (confianza 0.2579, tamaño de guion); se toma como '-' = 0"
+2025-08,muertos_en_conflictos_sociales,23,5,"Ene: se leyó 'a' (confianza 0.2099, tamaño de guion); se toma como '-' = 0"
+2025-10,muertos_en_conflictos_sociales,21,5,el reporte no trae esta serie; 2025-10 = 2 se tomó de Muertos Total en el cuadro 21 (muertos y/o heridos)
+2026-02,muertos_en_conflictos_sociales,23,5,el reporte no trae esta serie; 2026-02 = 0 se tomó de Muertos Total en el cuadro 23 (muertos y/o heridos)
+2026-03,muertos_en_conflictos_sociales,25,5,"Jun: se leyó '=' (confianza 0.7637, tamaño de guion); se toma como '-' = 0"
+2026-06,muertos_en_conflictos_sociales,21,5,el reporte no trae esta serie; 2026-06 = 0 se tomó de Muertos Total en el cuadro 21 (muertos y/o heridos)
+2026-07,muertos_en_conflictos_sociales,23,5,"Dic: se leyó '4' (confianza 0.5009, tamaño de guion); se toma como '-' = 0"
+2025-09,muertos_y_o_heridos_en_conflictos_sociales,21,5,lectura dudosa '1' (confianza 0.2569) en 'TOTAL' / Heridos PNP/FFAA; se toma como '-' = 0
+2026-07,muertos_y_o_heridos_en_conflictos_sociales,21,5,"columna 'Heridos Total': las filas suman 7, pero TOTAL dice 0"
+2026-07,muertos_y_o_heridos_en_conflictos_sociales,21,5,"columna 'Heridos Civiles': las filas suman 7, pero TOTAL dice 0"

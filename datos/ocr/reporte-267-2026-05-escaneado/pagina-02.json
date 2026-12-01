@@ -1,0 +1,1944 @@
+{
+ "pdf": "reporte-267-2026-05-escaneado.pdf",
+ "pagina": 2,
+ "ancho_px": 1191,
+ "alto_px": 1684,
+ "fragmentos": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.º 267 - MAYO 2026",
+   "confianza": 0.9887,
+   "caja": [
+    641,
+    78,
+    1078,
+    100
+   ],
+   "renglon": 1
+  },
+  {
+   "texto": "A continuación, el detalle de competencias, por tipo de conflicto:",
+   "confianza": 0.9944,
+   "caja": [
+    161,
+    130,
+    757,
+    157
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "Cuadro N° 7:",
+   "confianza": 0.9621,
+   "caja": [
+    561,
+    202,
+    678,
+    222
+   ],
+   "renglon": 3
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIALES POR AUTORIDAD COMPETENTE, SEGÚN TIPO, MAYO 2026",
+   "confianza": 0.9862,
+   "caja": [
+    220,
+    224,
+    1017,
+    252
+   ],
+   "renglon": 4
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 1.0,
+   "caja": [
+    533,
+    255,
+    706,
+    279
+   ],
+   "renglon": 5
+  },
+  {
+   "texto": "Tipo",
+   "confianza": 1.0,
+   "caja": [
+    193,
+    321,
+    239,
+    348
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "caja": [
+    371,
+    324,
+    434,
+    346
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "9/%",
+   "confianza": 0.6667,
+   "caja": [
+    487,
+    327,
+    505,
+    346
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Gobierno",
+   "confianza": 1.0,
+   "caja": [
+    554,
+    315,
+    635,
+    336
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Gobierno",
+   "confianza": 1.0,
+   "caja": [
+    648,
+    315,
+    728,
+    336
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Gobierno",
+   "confianza": 1.0,
+   "caja": [
+    736,
+    316,
+    817,
+    337
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Const.",
+   "confianza": 1.0,
+   "caja": [
+    844,
+    328,
+    899,
+    350
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Org.",
+   "confianza": 0.9992,
+   "caja": [
+    852,
+    304,
+    890,
+    328
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Poder",
+   "confianza": 1.0,
+   "caja": [
+    944,
+    314,
+    1000,
+    340
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Poder",
+   "confianza": 1.0,
+   "caja": [
+    1052,
+    317,
+    1107,
+    339
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "nacional",
+   "confianza": 1.0,
+   "caja": [
+    558,
+    341,
+    630,
+    358
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "regional",
+   "confianza": 1.0,
+   "caja": [
+    652,
+    340,
+    723,
+    361
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "local",
+   "confianza": 0.9996,
+   "caja": [
+    754,
+    340,
+    800,
+    361
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "Autónomo",
+   "confianza": 0.9998,
+   "caja": [
+    826,
+    351,
+    919,
+    374
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "Legislativo",
+   "confianza": 0.9999,
+   "caja": [
+    927,
+    341,
+    1018,
+    364
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "Judicial",
+   "confianza": 1.0,
+   "caja": [
+    1046,
+    342,
+    1112,
+    362
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "caja": [
+    78,
+    382,
+    146,
+    407
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "195",
+   "confianza": 1.0,
+   "caja": [
+    382,
+    385,
+    421,
+    409
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "100.0%",
+   "confianza": 1.0,
+   "caja": [
+    460,
+    385,
+    532,
+    410
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "127",
+   "confianza": 1.0,
+   "caja": [
+    574,
+    386,
+    615,
+    410
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "47",
+   "confianza": 1.0,
+   "caja": [
+    672,
+    386,
+    703,
+    411
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "16",
+   "confianza": 1.0,
+   "caja": [
+    761,
+    387,
+    793,
+    412
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    863,
+    389,
+    881,
+    411
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    963,
+    390,
+    981,
+    412
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    1068,
+    390,
+    1089,
+    414
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "Socioambiental",
+   "confianza": 1.0,
+   "caja": [
+    81,
+    415,
+    220,
+    436
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "98",
+   "confianza": 1.0,
+   "caja": [
+    386,
+    416,
+    417,
+    440
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "50.3%",
+   "confianza": 1.0,
+   "caja": [
+    466,
+    417,
+    525,
+    439
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "79",
+   "confianza": 1.0,
+   "caja": [
+    578,
+    417,
+    610,
+    441
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "16",
+   "confianza": 1.0,
+   "caja": [
+    673,
+    417,
+    703,
+    442
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    767,
+    418,
+    788,
+    442
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9999,
+   "caja": [
+    861,
+    418,
+    883,
+    443
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9995,
+   "caja": [
+    963,
+    420,
+    982,
+    444
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    1070,
+    421,
+    1089,
+    445
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "Asuntos de gobierno nacional",
+   "confianza": 0.9999,
+   "caja": [
+    79,
+    445,
+    347,
+    470
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "36",
+   "confianza": 1.0,
+   "caja": [
+    386,
+    446,
+    416,
+    471
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "18.5%",
+   "confianza": 1.0,
+   "caja": [
+    467,
+    448,
+    525,
+    470
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "35",
+   "confianza": 1.0,
+   "caja": [
+    577,
+    448,
+    609,
+    472
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    678,
+    449,
+    696,
+    471
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9999,
+   "caja": [
+    768,
+    450,
+    786,
+    472
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9997,
+   "caja": [
+    863,
+    450,
+    880,
+    473
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    963,
+    451,
+    980,
+    474
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    1070,
+    451,
+    1087,
+    474
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "Asuntos de gobierno local",
+   "confianza": 0.9999,
+   "caja": [
+    80,
+    478,
+    312,
+    498
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "15",
+   "confianza": 1.0,
+   "caja": [
+    386,
+    477,
+    416,
+    501
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "7.7%",
+   "confianza": 1.0,
+   "caja": [
+    471,
+    478,
+    520,
+    500
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    584,
+    480,
+    603,
+    500
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9999,
+   "caja": [
+    678,
+    480,
+    696,
+    501
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "12",
+   "confianza": 1.0,
+   "caja": [
+    761,
+    479,
+    791,
+    503
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    862,
+    481,
+    880,
+    502
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9999,
+   "caja": [
+    963,
+    482,
+    980,
+    503
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    1069,
+    483,
+    1087,
+    504
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "Asuntos de gobierno regional",
+   "confianza": 0.9999,
+   "caja": [
+    80,
+    507,
+    344,
+    531
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "16",
+   "confianza": 1.0,
+   "caja": [
+    385,
+    507,
+    416,
+    531
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "8.2%",
+   "confianza": 1.0,
+   "caja": [
+    470,
+    508,
+    520,
+    531
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9999,
+   "caja": [
+    584,
+    510,
+    602,
+    532
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "16",
+   "confianza": 1.0,
+   "caja": [
+    674,
+    510,
+    701,
+    532
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    768,
+    511,
+    786,
+    533
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9999,
+   "caja": [
+    862,
+    511,
+    880,
+    533
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9993,
+   "caja": [
+    963,
+    511,
+    980,
+    534
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9992,
+   "caja": [
+    1069,
+    512,
+    1088,
+    536
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "Comunal",
+   "confianza": 1.0,
+   "caja": [
+    78,
+    535,
+    165,
+    559
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "10",
+   "confianza": 1.0,
+   "caja": [
+    386,
+    536,
+    416,
+    561
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "5.1%",
+   "confianza": 1.0,
+   "caja": [
+    470,
+    538,
+    520,
+    561
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    583,
+    539,
+    602,
+    561
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "8",
+   "confianza": 1.0,
+   "caja": [
+    678,
+    539,
+    695,
+    562
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "0",
+   "confianza": 1.0,
+   "caja": [
+    768,
+    541,
+    786,
+    562
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    862,
+    541,
+    879,
+    563
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9999,
+   "caja": [
+    962,
+    542,
+    980,
+    564
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9966,
+   "caja": [
+    1069,
+    542,
+    1086,
+    564
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "Otros asuntos",
+   "confianza": 1.0,
+   "caja": [
+    78,
+    565,
+    208,
+    591
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "10",
+   "confianza": 1.0,
+   "caja": [
+    386,
+    567,
+    416,
+    592
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "5.1%",
+   "confianza": 1.0,
+   "caja": [
+    470,
+    569,
+    520,
+    592
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "5",
+   "confianza": 1.0,
+   "caja": [
+    584,
+    570,
+    602,
+    592
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    678,
+    570,
+    695,
+    593
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9997,
+   "caja": [
+    765,
+    570,
+    787,
+    594
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    862,
+    572,
+    879,
+    594
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9997,
+   "caja": [
+    962,
+    572,
+    980,
+    594
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    1069,
+    573,
+    1086,
+    595
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "Demarcación territorial",
+   "confianza": 1.0,
+   "caja": [
+    80,
+    597,
+    290,
+    618
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    391,
+    598,
+    409,
+    620
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "3.1%",
+   "confianza": 1.0,
+   "caja": [
+    470,
+    598,
+    519,
+    621
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    583,
+    599,
+    601,
+    622
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    678,
+    600,
+    695,
+    622
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "0",
+   "confianza": 1.0,
+   "caja": [
+    767,
+    601,
+    785,
+    623
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9999,
+   "caja": [
+    861,
+    601,
+    880,
+    625
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9997,
+   "caja": [
+    962,
+    602,
+    980,
+    624
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9997,
+   "caja": [
+    1068,
+    603,
+    1086,
+    625
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "Laboral",
+   "confianza": 1.0,
+   "caja": [
+    78,
+    626,
+    149,
+    647
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    391,
+    629,
+    409,
+    650
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "2.1%",
+   "confianza": 1.0,
+   "caja": [
+    470,
+    629,
+    519,
+    651
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    583,
+    630,
+    601,
+    652
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9999,
+   "caja": [
+    677,
+    630,
+    696,
+    653
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    767,
+    632,
+    785,
+    653
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9999,
+   "caja": [
+    861,
+    632,
+    879,
+    653
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    962,
+    632,
+    980,
+    654
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9977,
+   "caja": [
+    1068,
+    632,
+    1087,
+    656
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "Cultivo ilegal de coca",
+   "confianza": 1.0,
+   "caja": [
+    79,
+    656,
+    269,
+    680
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9994,
+   "caja": [
+    391,
+    658,
+    408,
+    680
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "0.0%",
+   "confianza": 1.0,
+   "caja": [
+    469,
+    658,
+    519,
+    681
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9997,
+   "caja": [
+    583,
+    658,
+    603,
+    682
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9988,
+   "caja": [
+    677,
+    659,
+    694,
+    682
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9997,
+   "caja": [
+    767,
+    660,
+    785,
+    682
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9996,
+   "caja": [
+    861,
+    661,
+    879,
+    683
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    962,
+    661,
+    981,
+    685
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9991,
+   "caja": [
+    1069,
+    662,
+    1086,
+    685
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "Electoral",
+   "confianza": 1.0,
+   "caja": [
+    79,
+    687,
+    162,
+    708
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9996,
+   "caja": [
+    390,
+    688,
+    408,
+    710
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "0.0%",
+   "confianza": 1.0,
+   "caja": [
+    469,
+    689,
+    518,
+    712
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9991,
+   "caja": [
+    582,
+    689,
+    602,
+    713
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9988,
+   "caja": [
+    676,
+    690,
+    694,
+    712
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    767,
+    691,
+    784,
+    713
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9995,
+   "caja": [
+    861,
+    691,
+    880,
+    715
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9999,
+   "caja": [
+    961,
+    692,
+    979,
+    714
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9988,
+   "caja": [
+    1068,
+    693,
+    1086,
+    715
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9912,
+   "caja": [
+    77,
+    712,
+    337,
+    734
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "3.3 CONFLICTOS SOCIALES NUEVOS",
+   "confianza": 0.9978,
+   "caja": [
+    116,
+    761,
+    512,
+    787
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "Durante el mes se registraron 8 conflictos nuevos. A continuación, se presenta la frecuencia",
+   "confianza": 0.9862,
+   "caja": [
+    157,
+    799,
+    1072,
+    828
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "mensual del último año:",
+   "confianza": 0.965,
+   "caja": [
+    157,
+    826,
+    382,
+    848
+   ],
+   "renglon": 22
+  },
+  {
+   "texto": "Cuadro N° 8:",
+   "confianza": 0.9871,
+   "caja": [
+    536,
+    910,
+    653,
+    929
+   ],
+   "renglon": 23
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIALES NUEVOS REGISTRADOS, POR MES, MAYO 2025-26",
+   "confianza": 0.9977,
+   "caja": [
+    231,
+    930,
+    955,
+    960
+   ],
+   "renglon": 24
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9999,
+   "caja": [
+    507,
+    959,
+    680,
+    986
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "caja": [
+    409,
+    996,
+    459,
+    1019
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "2026",
+   "confianza": 1.0,
+   "caja": [
+    822,
+    999,
+    871,
+    1022
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "May",
+   "confianza": 1.0,
+   "caja": [
+    188,
+    1022,
+    238,
+    1051
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Jun",
+   "confianza": 1.0,
+   "caja": [
+    254,
+    1021,
+    295,
+    1048
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9999,
+   "caja": [
+    323,
+    1023,
+    356,
+    1048
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Ago",
+   "confianza": 0.9999,
+   "caja": [
+    380,
+    1024,
+    424,
+    1051
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Set",
+   "confianza": 0.9999,
+   "caja": [
+    447,
+    1025,
+    485,
+    1049
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Oct",
+   "confianza": 1.0,
+   "caja": [
+    510,
+    1025,
+    549,
+    1049
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Nov",
+   "confianza": 0.9999,
+   "caja": [
+    570,
+    1026,
+    614,
+    1049
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Dic",
+   "confianza": 1.0,
+   "caja": [
+    638,
+    1025,
+    674,
+    1050
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Ene",
+   "confianza": 1.0,
+   "caja": [
+    698,
+    1026,
+    738,
+    1050
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Feb",
+   "confianza": 1.0,
+   "caja": [
+    760,
+    1026,
+    801,
+    1050
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Mar",
+   "confianza": 1.0,
+   "caja": [
+    821,
+    1026,
+    868,
+    1052
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Abr",
+   "confianza": 0.8725,
+   "caja": [
+    888,
+    1027,
+    927,
+    1051
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "May",
+   "confianza": 1.0,
+   "caja": [
+    949,
+    1027,
+    997,
+    1053
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    204,
+    1052,
+    222,
+    1073
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    267,
+    1053,
+    285,
+    1073
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "8",
+   "confianza": 1.0,
+   "caja": [
+    330,
+    1052,
+    348,
+    1074
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    393,
+    1053,
+    411,
+    1074
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "15",
+   "confianza": 1.0,
+   "caja": [
+    452,
+    1053,
+    480,
+    1075
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "11",
+   "confianza": 1.0,
+   "caja": [
+    514,
+    1052,
+    544,
+    1077
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "10",
+   "confianza": 1.0,
+   "caja": [
+    576,
+    1053,
+    608,
+    1077
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "10",
+   "confianza": 1.0,
+   "caja": [
+    640,
+    1053,
+    671,
+    1077
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "7",
+   "confianza": 1.0,
+   "caja": [
+    709,
+    1055,
+    727,
+    1077
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "8",
+   "confianza": 1.0,
+   "caja": [
+    773,
+    1056,
+    791,
+    1077
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    835,
+    1056,
+    853,
+    1078
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    898,
+    1056,
+    917,
+    1080
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "8",
+   "confianza": 1.0,
+   "caja": [
+    964,
+    1057,
+    981,
+    1078
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+   "confianza": 0.9973,
+   "caja": [
+    184,
+    1083,
+    450,
+    1105
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "N.°",
+   "confianza": 0.8439,
+   "caja": [
+    102,
+    1243,
+    133,
+    1264
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "Lugar",
+   "confianza": 1.0,
+   "caja": [
+    220,
+    1242,
+    275,
+    1270
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "Caso",
+   "confianza": 1.0,
+   "caja": [
+    695,
+    1247,
+    740,
+    1269
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "UCAYALI",
+   "confianza": 1.0,
+   "caja": [
+    224,
+    1288,
+    294,
+    1309
+   ],
+   "renglon": 31
+  },
+  {
+   "texto": "Tipo: Otros asuntos",
+   "confianza": 1.0,
+   "caja": [
+    638,
+    1294,
+    802,
+    1315
+   ],
+   "renglon": 31
+  },
+  {
+   "texto": "Distrito de Calleria,",
+   "confianza": 0.9994,
+   "caja": [
+    186,
+    1311,
+    330,
+    1334
+   ],
+   "renglon": 32
+  },
+  {
+   "texto": "1.",
+   "confianza": 0.9996,
+   "caja": [
+    108,
+    1328,
+    127,
+    1346
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "provincia de Coronel",
+   "confianza": 0.9988,
+   "caja": [
+    180,
+    1332,
+    335,
+    1355
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "Estudiantes de la Universidad Nacional de Ucayali exigen a las autoridades universitarias",
+   "confianza": 0.9962,
+   "caja": [
+    369,
+    1324,
+    1068,
+    1351
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "Portillo",
+   "confianza": 1.0,
+   "caja": [
+    228,
+    1354,
+    288,
+    1375
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "atención a pliego de reclamos sobre temas de infraestructura, calidad académica,",
+   "confianza": 0.9896,
+   "caja": [
+    369,
+    1345,
+    1066,
+    1372
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "bienestar universitario y otros.",
+   "confianza": 0.9999,
+   "caja": [
+    369,
+    1367,
+    610,
+    1390
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "AYACUCHO",
+   "confianza": 1.0,
+   "caja": [
+    212,
+    1410,
+    303,
+    1431
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "Tipo: Otros asuntos",
+   "confianza": 0.9999,
+   "caja": [
+    635,
+    1413,
+    802,
+    1439
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "2.",
+   "confianza": 0.9975,
+   "caja": [
+    107,
+    1437,
+    128,
+    1458
+   ],
+   "renglon": 37
+  },
+  {
+   "texto": "Distrito de Ayacucho,",
+   "confianza": 1.0,
+   "caja": [
+    178,
+    1431,
+    336,
+    1454
+   ],
+   "renglon": 37
+  },
+  {
+   "texto": "provincia Huamanga",
+   "confianza": 0.9998,
+   "caja": [
+    180,
+    1454,
+    333,
+    1474
+   ],
+   "renglon": 38
+  },
+  {
+   "texto": "Estudiantes de la Universidad Nacional de San Cristóbal de Huamanga exigen atención",
+   "confianza": 0.997,
+   "caja": [
+    368,
+    1445,
+    1073,
+    1473
+   ],
+   "renglon": 38
+  },
+  {
+   "texto": "a pliego de reclamos sobre temas académicos y administrativos.",
+   "confianza": 0.9924,
+   "caja": [
+    368,
+    1467,
+    882,
+    1492
+   ],
+   "renglon": 39
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 27",
+   "confianza": 0.9963,
+   "caja": [
+    132,
+    1578,
+    1081,
+    1609
+   ],
+   "renglon": 40
+  }
+ ]
+}

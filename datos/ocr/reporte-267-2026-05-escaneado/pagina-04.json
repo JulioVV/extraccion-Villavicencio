@@ -1,0 +1,624 @@
+{
+ "pdf": "reporte-267-2026-05-escaneado.pdf",
+ "pagina": 4,
+ "ancho_px": 1191,
+ "alto_px": 1684,
+ "fragmentos": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.º 267 - MAYO 2026",
+   "confianza": 0.9693,
+   "caja": [
+    639,
+    76,
+    1078,
+    96
+   ],
+   "renglon": 1
+  },
+  {
+   "texto": "actividades hidrocarburíferas con 17.3% (17 casos). A continuación, el cuadro de distribución de",
+   "confianza": 0.9942,
+   "caja": [
+    158,
+    130,
+    1077,
+    157
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "conflictos socioambientales de acuerdo con cada actividad:",
+   "confianza": 0.993,
+   "caja": [
+    159,
+    156,
+    711,
+    179
+   ],
+   "renglon": 3
+  },
+  {
+   "texto": "Cuadro N.° 15:",
+   "confianza": 0.9865,
+   "caja": [
+    530,
+    234,
+    664,
+    255
+   ],
+   "renglon": 4
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, MAYO 2026",
+   "confianza": 0.9994,
+   "caja": [
+    263,
+    257,
+    931,
+    284
+   ],
+   "renglon": 5
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 1.0,
+   "caja": [
+    509,
+    285,
+    683,
+    312
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Actividad",
+   "confianza": 1.0,
+   "caja": [
+    435,
+    317,
+    524,
+    341
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "Conteo",
+   "confianza": 1.0,
+   "caja": [
+    669,
+    319,
+    738,
+    341
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "%%",
+   "confianza": 0.6686,
+   "caja": [
+    807,
+    316,
+    833,
+    342
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "caja": [
+    319,
+    346,
+    386,
+    371
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "98",
+   "confianza": 1.0,
+   "caja": [
+    687,
+    348,
+    719,
+    372
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "100.0%",
+   "confianza": 1.0,
+   "caja": [
+    786,
+    350,
+    856,
+    371
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "Minería",
+   "confianza": 0.9998,
+   "caja": [
+    319,
+    375,
+    396,
+    403
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "64",
+   "confianza": 1.0,
+   "caja": [
+    688,
+    378,
+    719,
+    403
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "65.3%",
+   "confianza": 1.0,
+   "caja": [
+    791,
+    380,
+    851,
+    402
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "Hidrocarburos",
+   "confianza": 1.0,
+   "caja": [
+    320,
+    407,
+    453,
+    433
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "17",
+   "confianza": 1.0,
+   "caja": [
+    688,
+    409,
+    718,
+    434
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "17.3%",
+   "confianza": 1.0,
+   "caja": [
+    790,
+    409,
+    852,
+    434
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "Residuos y saneamiento",
+   "confianza": 0.9994,
+   "caja": [
+    322,
+    440,
+    539,
+    461
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "7",
+   "confianza": 1.0,
+   "caja": [
+    692,
+    439,
+    713,
+    464
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "7.1%",
+   "confianza": 1.0,
+   "caja": [
+    795,
+    440,
+    846,
+    463
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "Otros",
+   "confianza": 0.9999,
+   "caja": [
+    319,
+    467,
+    377,
+    492
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "7",
+   "confianza": 1.0,
+   "caja": [
+    692,
+    469,
+    713,
+    493
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "7.1%",
+   "confianza": 1.0,
+   "caja": [
+    796,
+    470,
+    846,
+    492
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "Energía",
+   "confianza": 0.9998,
+   "caja": [
+    318,
+    496,
+    393,
+    525
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    694,
+    499,
+    711,
+    523
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "1.0%",
+   "confianza": 1.0,
+   "caja": [
+    796,
+    500,
+    846,
+    523
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "Forestales",
+   "confianza": 1.0,
+   "caja": [
+    319,
+    528,
+    416,
+    552
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    694,
+    530,
+    711,
+    553
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "2.0%",
+   "confianza": 1.0,
+   "caja": [
+    796,
+    530,
+    845,
+    553
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "Agroindustrial",
+   "confianza": 1.0,
+   "caja": [
+    320,
+    558,
+    452,
+    582
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9991,
+   "caja": [
+    692,
+    559,
+    713,
+    583
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "0.0%",
+   "confianza": 1.0,
+   "caja": [
+    795,
+    560,
+    845,
+    583
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9775,
+   "caja": [
+    320,
+    586,
+    576,
+    603
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "Gráfico N° 11",
+   "confianza": 0.9831,
+   "caja": [
+    513,
+    713,
+    632,
+    734
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIOAMBIENTALES POR ACTIVIDAD, MAYO2026",
+   "confianza": 0.9968,
+   "caja": [
+    230,
+    737,
+    911,
+    765
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "(Distribución porcentual)",
+   "confianza": 1.0,
+   "caja": [
+    460,
+    766,
+    681,
+    792
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "Hidrocarburos",
+   "confianza": 1.0,
+   "caja": [
+    540,
+    845,
+    652,
+    866
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "Residuos y saneamiento",
+   "confianza": 0.9992,
+   "caja": [
+    800,
+    837,
+    984,
+    857
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "17.3%",
+   "confianza": 1.0,
+   "caja": [
+    569,
+    866,
+    623,
+    888
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "7.1%",
+   "confianza": 1.0,
+   "caja": [
+    868,
+    858,
+    914,
+    880
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "Otros",
+   "confianza": 0.9999,
+   "caja": [
+    874,
+    939,
+    923,
+    961
+   ],
+   "renglon": 22
+  },
+  {
+   "texto": "7.1%",
+   "confianza": 1.0,
+   "caja": [
+    875,
+    961,
+    920,
+    983
+   ],
+   "renglon": 23
+  },
+  {
+   "texto": "Minería",
+   "confianza": 0.9971,
+   "caja": [
+    417,
+    1032,
+    481,
+    1053
+   ],
+   "renglon": 24
+  },
+  {
+   "texto": "Energía",
+   "confianza": 0.9994,
+   "caja": [
+    823,
+    1039,
+    884,
+    1060
+   ],
+   "renglon": 24
+  },
+  {
+   "texto": "65.3%",
+   "confianza": 1.0,
+   "caja": [
+    422,
+    1053,
+    476,
+    1075
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "1.0%",
+   "confianza": 1.0,
+   "caja": [
+    830,
+    1061,
+    876,
+    1083
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Forestales",
+   "confianza": 1.0,
+   "caja": [
+    836,
+    1156,
+    918,
+    1177
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "2.0%",
+   "confianza": 1.0,
+   "caja": [
+    855,
+    1177,
+    899,
+    1198
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9949,
+   "caja": [
+    244,
+    1260,
+    501,
+    1279
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "5.3 FRECUENCIA DE LOS CONFLICTOS SOCIOAMBIENTALES",
+   "confianza": 0.9996,
+   "caja": [
+    112,
+    1330,
+    753,
+    1357
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "A continuación, la frecuencia mensual del último año:",
+   "confianza": 0.9986,
+   "caja": [
+    153,
+    1367,
+    651,
+    1390
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "Cuadro N° 16:",
+   "confianza": 0.9675,
+   "caja": [
+    528,
+    1449,
+    656,
+    1470
+   ],
+   "renglon": 31
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIOAMBIENTALES REGISTRADOS, POR MES, MAYO 2025-26",
+   "confianza": 0.9965,
+   "caja": [
+    218,
+    1471,
+    964,
+    1500
+   ],
+   "renglon": 32
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 1.0,
+   "caja": [
+    505,
+    1502,
+    679,
+    1526
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 35",
+   "confianza": 0.992,
+   "caja": [
+    131,
+    1581,
+    1085,
+    1611
+   ],
+   "renglon": 34
+  }
+ ]
+}

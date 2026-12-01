@@ -1,0 +1,910 @@
+{
+ "pdf": "reporte-269-2026-07-escaneado.pdf",
+ "pagina": 4,
+ "ancho_px": 1191,
+ "alto_px": 1684,
+ "fragmentos": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.º 269 - JULIO 2026",
+   "confianza": 0.995,
+   "caja": [
+    647,
+    84,
+    1079,
+    113
+   ],
+   "renglon": 1
+  },
+  {
+   "texto": "Cuadro N.° 15:",
+   "confianza": 0.9687,
+   "caja": [
+    536,
+    164,
+    671,
+    190
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, JULIO 2026",
+   "confianza": 0.9992,
+   "caja": [
+    277,
+    186,
+    929,
+    220
+   ],
+   "renglon": 3
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 1.0,
+   "caja": [
+    517,
+    216,
+    689,
+    244
+   ],
+   "renglon": 4
+  },
+  {
+   "texto": "Actividad",
+   "confianza": 1.0,
+   "caja": [
+    442,
+    246,
+    532,
+    270
+   ],
+   "renglon": 5
+  },
+  {
+   "texto": "Conteo",
+   "confianza": 1.0,
+   "caja": [
+    674,
+    249,
+    744,
+    274
+   ],
+   "renglon": 5
+  },
+  {
+   "texto": "9%",
+   "confianza": 0.7157,
+   "caja": [
+    812,
+    252,
+    835,
+    274
+   ],
+   "renglon": 5
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "caja": [
+    327,
+    273,
+    395,
+    301
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "94",
+   "confianza": 1.0,
+   "caja": [
+    692,
+    280,
+    723,
+    305
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "100.0%",
+   "confianza": 1.0,
+   "caja": [
+    787,
+    280,
+    859,
+    307
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Minería",
+   "confianza": 0.9994,
+   "caja": [
+    329,
+    306,
+    404,
+    331
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "61",
+   "confianza": 1.0,
+   "caja": [
+    692,
+    311,
+    723,
+    336
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "64.9%",
+   "confianza": 1.0,
+   "caja": [
+    794,
+    314,
+    853,
+    336
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "Hidrocarburos",
+   "confianza": 1.0,
+   "caja": [
+    328,
+    335,
+    460,
+    362
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "16",
+   "confianza": 1.0,
+   "caja": [
+    692,
+    342,
+    722,
+    366
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "17.0%",
+   "confianza": 1.0,
+   "caja": [
+    793,
+    343,
+    854,
+    367
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "Residuos y saneamiento",
+   "confianza": 0.9999,
+   "caja": [
+    328,
+    365,
+    545,
+    392
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "7",
+   "confianza": 1.0,
+   "caja": [
+    696,
+    371,
+    717,
+    395
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "7.4%",
+   "confianza": 1.0,
+   "caja": [
+    797,
+    373,
+    848,
+    396
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "Otros",
+   "confianza": 1.0,
+   "caja": [
+    327,
+    394,
+    384,
+    420
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "7",
+   "confianza": 1.0,
+   "caja": [
+    696,
+    399,
+    716,
+    425
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "7.4%",
+   "confianza": 1.0,
+   "caja": [
+    797,
+    402,
+    847,
+    425
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "Forestales",
+   "confianza": 1.0,
+   "caja": [
+    326,
+    423,
+    424,
+    450
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    698,
+    431,
+    715,
+    453
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "2.1%",
+   "confianza": 1.0,
+   "caja": [
+    797,
+    432,
+    846,
+    455
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "Energía",
+   "confianza": 0.9999,
+   "caja": [
+    326,
+    452,
+    400,
+    481
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9998,
+   "caja": [
+    697,
+    460,
+    716,
+    484
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "1.1%",
+   "confianza": 1.0,
+   "caja": [
+    797,
+    461,
+    846,
+    484
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "Agroindustrial",
+   "confianza": 1.0,
+   "caja": [
+    326,
+    485,
+    457,
+    508
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9984,
+   "caja": [
+    696,
+    490,
+    715,
+    513
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "0.0%",
+   "confianza": 1.0,
+   "caja": [
+    796,
+    491,
+    846,
+    513
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9878,
+   "caja": [
+    325,
+    510,
+    582,
+    533
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "Gráfico N° 11",
+   "confianza": 0.9772,
+   "caja": [
+    515,
+    637,
+    632,
+    661
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIOAMBIENTALES POR ACTIVIDAD, MAYO2026",
+   "confianza": 0.9946,
+   "caja": [
+    236,
+    658,
+    909,
+    695
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "(Distribución porcentual)",
+   "confianza": 1.0,
+   "caja": [
+    463,
+    690,
+    682,
+    718
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "Hidrocarburos",
+   "confianza": 1.0,
+   "caja": [
+    535,
+    764,
+    646,
+    788
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Residuos y saneamiento",
+   "confianza": 0.995,
+   "caja": [
+    794,
+    755,
+    978,
+    779
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "17.0%",
+   "confianza": 1.0,
+   "caja": [
+    562,
+    785,
+    617,
+    811
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "7.4%",
+   "confianza": 1.0,
+   "caja": [
+    863,
+    777,
+    908,
+    800
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "Otros",
+   "confianza": 0.9999,
+   "caja": [
+    871,
+    862,
+    919,
+    884
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "7.4%",
+   "confianza": 1.0,
+   "caja": [
+    872,
+    883,
+    916,
+    906
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "Minería",
+   "confianza": 0.9941,
+   "caja": [
+    419,
+    956,
+    483,
+    977
+   ],
+   "renglon": 22
+  },
+  {
+   "texto": "64.9%",
+   "confianza": 1.0,
+   "caja": [
+    424,
+    977,
+    478,
+    999
+   ],
+   "renglon": 23
+  },
+  {
+   "texto": "Forestales",
+   "confianza": 1.0,
+   "caja": [
+    807,
+    970,
+    888,
+    991
+   ],
+   "renglon": 23
+  },
+  {
+   "texto": "2.1%",
+   "confianza": 1.0,
+   "caja": [
+    824,
+    990,
+    869,
+    1012
+   ],
+   "renglon": 24
+  },
+  {
+   "texto": "Energía",
+   "confianza": 0.9996,
+   "caja": [
+    837,
+    1083,
+    900,
+    1108
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "1.1%",
+   "confianza": 1.0,
+   "caja": [
+    845,
+    1106,
+    890,
+    1128
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9982,
+   "caja": [
+    244,
+    1177,
+    502,
+    1200
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "5.3 FRECUENCIA DE LOS CONFLICTOS SOCIOAMBIENTALES",
+   "confianza": 0.9992,
+   "caja": [
+    115,
+    1244,
+    748,
+    1278
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "A continuación, la frecuencia mensual del último año:",
+   "confianza": 0.9936,
+   "caja": [
+    154,
+    1280,
+    646,
+    1310
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "Cuadro N° 16:",
+   "confianza": 0.9952,
+   "caja": [
+    522,
+    1363,
+    652,
+    1389
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIOAMBIENTALES REGISTRADOS, POR MES, JULIO 2025-26",
+   "confianza": 0.9925,
+   "caja": [
+    222,
+    1385,
+    951,
+    1420
+   ],
+   "renglon": 31
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 1.0,
+   "caja": [
+    500,
+    1416,
+    672,
+    1444
+   ],
+   "renglon": 32
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "caja": [
+    339,
+    1450,
+    391,
+    1475
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "2026",
+   "confianza": 1.0,
+   "caja": [
+    747,
+    1455,
+    800,
+    1480
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9999,
+   "caja": [
+    191,
+    1476,
+    225,
+    1502
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Ago",
+   "confianza": 0.9999,
+   "caja": [
+    248,
+    1476,
+    294,
+    1508
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Set",
+   "confianza": 1.0,
+   "caja": [
+    315,
+    1479,
+    352,
+    1503
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Oct",
+   "confianza": 1.0,
+   "caja": [
+    377,
+    1480,
+    416,
+    1504
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Nov",
+   "confianza": 1.0,
+   "caja": [
+    437,
+    1480,
+    483,
+    1506
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Dic",
+   "confianza": 1.0,
+   "caja": [
+    504,
+    1481,
+    540,
+    1505
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9998,
+   "caja": [
+    562,
+    1481,
+    605,
+    1508
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Feb",
+   "confianza": 1.0,
+   "caja": [
+    625,
+    1482,
+    668,
+    1509
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Mar",
+   "confianza": 1.0,
+   "caja": [
+    685,
+    1483,
+    733,
+    1509
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "caja": [
+    751,
+    1485,
+    792,
+    1509
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "May",
+   "confianza": 1.0,
+   "caja": [
+    810,
+    1485,
+    858,
+    1513
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Jun",
+   "confianza": 1.0,
+   "caja": [
+    876,
+    1487,
+    915,
+    1511
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9995,
+   "caja": [
+    944,
+    1487,
+    976,
+    1512
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "100",
+   "confianza": 1.0,
+   "caja": [
+    189,
+    1505,
+    229,
+    1529
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "98",
+   "confianza": 1.0,
+   "caja": [
+    256,
+    1506,
+    287,
+    1531
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "98",
+   "confianza": 1.0,
+   "caja": [
+    318,
+    1507,
+    349,
+    1532
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "97",
+   "confianza": 1.0,
+   "caja": [
+    380,
+    1508,
+    411,
+    1533
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "99",
+   "confianza": 1.0,
+   "caja": [
+    443,
+    1509,
+    474,
+    1534
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "101",
+   "confianza": 1.0,
+   "caja": [
+    502,
+    1510,
+    541,
+    1534
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "99",
+   "confianza": 1.0,
+   "caja": [
+    568,
+    1510,
+    600,
+    1535
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "98",
+   "confianza": 1.0,
+   "caja": [
+    631,
+    1511,
+    663,
+    1536
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "98",
+   "confianza": 1.0,
+   "caja": [
+    692,
+    1512,
+    724,
+    1537
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "97",
+   "confianza": 1.0,
+   "caja": [
+    755,
+    1513,
+    787,
+    1538
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "98",
+   "confianza": 1.0,
+   "caja": [
+    818,
+    1514,
+    850,
+    1539
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "96",
+   "confianza": 1.0,
+   "caja": [
+    880,
+    1515,
+    912,
+    1540
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "94",
+   "confianza": 1.0,
+   "caja": [
+    946,
+    1515,
+    976,
+    1540
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 47",
+   "confianza": 0.99,
+   "caja": [
+    128,
+    1564,
+    1072,
+    1608
+   ],
+   "renglon": 36
+  }
+ ]
+}

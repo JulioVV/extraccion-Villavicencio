@@ -1,0 +1,1878 @@
+{
+ "pdf": "reporte-260-2025-10-escaneado.pdf",
+ "pagina": 5,
+ "ancho_px": 1191,
+ "alto_px": 1684,
+ "fragmentos": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.º 26o - Octubre 2025",
+   "confianza": 0.9805,
+   "caja": [
+    624,
+    75,
+    1078,
+    98
+   ],
+   "renglon": 1
+  },
+  {
+   "texto": "N°",
+   "confianza": 0.6891,
+   "caja": [
+    130,
+    131,
+    149,
+    148
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "Fecha",
+   "confianza": 1.0,
+   "caja": [
+    213,
+    131,
+    262,
+    150
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "Medida",
+   "confianza": 1.0,
+   "caja": [
+    342,
+    132,
+    399,
+    150
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "Actores",
+   "confianza": 1.0,
+   "caja": [
+    529,
+    130,
+    592,
+    153
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "Lugar",
+   "confianza": 1.0,
+   "caja": [
+    735,
+    134,
+    781,
+    153
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "Demanda",
+   "confianza": 1.0,
+   "caja": [
+    935,
+    135,
+    1005,
+    153
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "el",
+   "confianza": 1.0,
+   "caja": [
+    843,
+    156,
+    861,
+    174
+   ],
+   "renglon": 3
+  },
+  {
+   "texto": "CP",
+   "confianza": 0.9998,
+   "caja": [
+    1069,
+    155,
+    1096,
+    176
+   ],
+   "renglon": 3
+  },
+  {
+   "texto": "Chocán.",
+   "confianza": 0.9986,
+   "caja": [
+    843,
+    172,
+    906,
+    193
+   ],
+   "renglon": 4
+  },
+  {
+   "texto": "Trujillo,",
+   "confianza": 0.9972,
+   "caja": [
+    727,
+    201,
+    785,
+    221
+   ],
+   "renglon": 5
+  },
+  {
+   "texto": "Rechazo a la presencia y eventual",
+   "confianza": 0.9811,
+   "caja": [
+    842,
+    191,
+    1097,
+    213
+   ],
+   "renglon": 5
+  },
+  {
+   "texto": "252",
+   "confianza": 1.0,
+   "caja": [
+    124,
+    215,
+    156,
+    235
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "30/10/2025",
+   "confianza": 1.0,
+   "caja": [
+    196,
+    216,
+    279,
+    234
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Concentración",
+   "confianza": 1.0,
+   "caja": [
+    317,
+    216,
+    426,
+    236
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Población local",
+   "confianza": 0.9999,
+   "caja": [
+    451,
+    216,
+    563,
+    236
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Huanchaco, La",
+   "confianza": 0.9986,
+   "caja": [
+    700,
+    218,
+    813,
+    238
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "candidatura presidencial de la",
+   "confianza": 0.9884,
+   "caja": [
+    842,
+    209,
+    1096,
+    230
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Libertad",
+   "confianza": 1.0,
+   "caja": [
+    725,
+    237,
+    788,
+    255
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "lideresa del partido",
+   "confianza": 0.9772,
+   "caja": [
+    841,
+    227,
+    1022,
+    249
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "\"Fuerza",
+   "confianza": 0.9997,
+   "caja": [
+    1014,
+    230,
+    1095,
+    248
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "Popular\"",
+   "confianza": 0.9997,
+   "caja": [
+    842,
+    246,
+    908,
+    267
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "Exigen el reconocimiento del",
+   "confianza": 0.9961,
+   "caja": [
+    841,
+    265,
+    1098,
+    287
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "derecho de propiedad de la",
+   "confianza": 0.9941,
+   "caja": [
+    842,
+    285,
+    1096,
+    305
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "La Asociación de Productores",
+   "confianza": 0.9961,
+   "caja": [
+    450,
+    310,
+    671,
+    331
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "Asociación de Productores y",
+   "confianza": 0.9998,
+   "caja": [
+    841,
+    302,
+    1097,
+    325
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "253",
+   "confianza": 1.0,
+   "caja": [
+    123,
+    327,
+    156,
+    347
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "30/10/2025",
+   "confianza": 1.0,
+   "caja": [
+    195,
+    328,
+    279,
+    346
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "Bloquo de vía",
+   "confianza": 0.9997,
+   "caja": [
+    318,
+    327,
+    422,
+    350
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "y",
+   "confianza": 1.0,
+   "caja": [
+    451,
+    333,
+    464,
+    349
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "Propietarios",
+   "confianza": 1.0,
+   "caja": [
+    579,
+    330,
+    669,
+    348
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "Santa, Cáceres",
+   "confianza": 0.9745,
+   "caja": [
+    698,
+    320,
+    814,
+    340
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "Propietarios del sector Cunca y",
+   "confianza": 0.9999,
+   "caja": [
+    841,
+    321,
+    1097,
+    344
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "del sector Cunca y Cochapetí",
+   "confianza": 0.9715,
+   "caja": [
+    450,
+    346,
+    665,
+    368
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "del Perú, Áncash",
+   "confianza": 0.9939,
+   "caja": [
+    692,
+    338,
+    818,
+    357
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "Cochapeti",
+   "confianza": 0.9986,
+   "caja": [
+    843,
+    341,
+    920,
+    358
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "Nota. La medida se inició el 18 de",
+   "confianza": 0.9999,
+   "caja": [
+    841,
+    356,
+    1095,
+    377
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "septiembre y se mantiene al cierre",
+   "confianza": 0.9961,
+   "caja": [
+    842,
+    376,
+    1094,
+    395
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "del reporte",
+   "confianza": 0.9992,
+   "caja": [
+    843,
+    396,
+    923,
+    413
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "Exigen al Congreso de la República",
+   "confianza": 0.9862,
+   "caja": [
+    842,
+    414,
+    1095,
+    434
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "la promulgación del P.L N.º 32242,",
+   "confianza": 0.9906,
+   "caja": [
+    840,
+    432,
+    1094,
+    453
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Sindicato",
+   "confianza": 1.0,
+   "caja": [
+    451,
+    449,
+    520,
+    467
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "Unitario",
+   "confianza": 1.0,
+   "caja": [
+    553,
+    450,
+    614,
+    467
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    647,
+    451,
+    669,
+    468
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "\"Ley que establece la mejora de las",
+   "confianza": 0.9995,
+   "caja": [
+    843,
+    451,
+    1095,
+    471
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "254",
+   "confianza": 1.0,
+   "caja": [
+    123,
+    474,
+    155,
+    493
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "31/10/2025",
+   "confianza": 1.0,
+   "caja": [
+    193,
+    473,
+    278,
+    495
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "Concentración",
+   "confianza": 1.0,
+   "caja": [
+    315,
+    475,
+    422,
+    494
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "Trabajadores en la Educación",
+   "confianza": 0.9999,
+   "caja": [
+    450,
+    467,
+    670,
+    488
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "Trujillo, Trujillo, La",
+   "confianza": 0.9935,
+   "caja": [
+    689,
+    468,
+    823,
+    488
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "pensiones del sector Educación, el",
+   "confianza": 0.9972,
+   "caja": [
+    842,
+    471,
+    1094,
+    488
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "del",
+   "confianza": 1.0,
+   "caja": [
+    450,
+    487,
+    477,
+    504
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "Perú",
+   "confianza": 0.9994,
+   "caja": [
+    631,
+    487,
+    670,
+    505
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "Libertad",
+   "confianza": 1.0,
+   "caja": [
+    723,
+    484,
+    788,
+    506
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "aumento salarial para los docentes",
+   "confianza": 0.9998,
+   "caja": [
+    842,
+    490,
+    1093,
+    506
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "(SUTEP) - La Libertad",
+   "confianza": 0.9698,
+   "caja": [
+    450,
+    503,
+    616,
+    523
+   ],
+   "renglon": 22
+  },
+  {
+   "texto": "activos y auxiliares de educación a",
+   "confianza": 0.9997,
+   "caja": [
+    842,
+    506,
+    1094,
+    523
+   ],
+   "renglon": 22
+  },
+  {
+   "texto": "partir del año fiscal 2026 y el pago",
+   "confianza": 0.9997,
+   "caja": [
+    841,
+    523,
+    1094,
+    543
+   ],
+   "renglon": 23
+  },
+  {
+   "texto": "de bonos pendientes",
+   "confianza": 0.9999,
+   "caja": [
+    842,
+    543,
+    994,
+    560
+   ],
+   "renglon": 24
+  },
+  {
+   "texto": "Santa Anita, Lima,",
+   "confianza": 0.9984,
+   "caja": [
+    688,
+    560,
+    821,
+    579
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Rechazo a la presencia del",
+   "confianza": 0.979,
+   "caja": [
+    840,
+    560,
+    1095,
+    581
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "255",
+   "confianza": 1.0,
+   "caja": [
+    123,
+    575,
+    155,
+    595
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "31/10/2025",
+   "confianza": 1.0,
+   "caja": [
+    194,
+    576,
+    277,
+    594
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "Plantón",
+   "confianza": 0.9998,
+   "caja": [
+    339,
+    576,
+    399,
+    597
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "Vecinos de Santa Anita",
+   "confianza": 0.9754,
+   "caja": [
+    450,
+    577,
+    619,
+    596
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "Lima",
+   "confianza": 1.0,
+   "caja": [
+    734,
+    579,
+    776,
+    598
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "candidato presidencial de la",
+   "confianza": 0.9859,
+   "caja": [
+    841,
+    578,
+    1095,
+    600
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "Metropolitana",
+   "confianza": 1.0,
+   "caja": [
+    704,
+    597,
+    806,
+    617
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "agrupación \"Renovación Popular\"",
+   "confianza": 0.9837,
+   "caja": [
+    842,
+    600,
+    1082,
+    617
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Familiares de ciudadanos que",
+   "confianza": 0.998,
+   "caja": [
+    449,
+    614,
+    667,
+    636
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "San Román,",
+   "confianza": 0.9979,
+   "caja": [
+    707,
+    622,
+    801,
+    646
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "Exigen condena para conductor del",
+   "confianza": 0.9955,
+   "caja": [
+    840,
+    617,
+    1094,
+    637
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "256",
+   "confianza": 1.0,
+   "caja": [
+    122,
+    632,
+    154,
+    650
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "31/10/2025",
+   "confianza": 1.0,
+   "caja": [
+    193,
+    631,
+    278,
+    651
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "Concentración",
+   "confianza": 1.0,
+   "caja": [
+    315,
+    632,
+    423,
+    652
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "fallecieron en accidente de",
+   "confianza": 0.9885,
+   "caja": [
+    449,
+    633,
+    668,
+    652
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "bus y el cierre de la empresa",
+   "confianza": 0.9997,
+   "caja": [
+    840,
+    634,
+    1094,
+    656
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "bus Universal en 05/2024",
+   "confianza": 0.9986,
+   "caja": [
+    450,
+    653,
+    634,
+    670
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "Juliaca, Puno",
+   "confianza": 0.9991,
+   "caja": [
+    704,
+    643,
+    806,
+    663
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "Universal",
+   "confianza": 1.0,
+   "caja": [
+    842,
+    654,
+    912,
+    672
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "Sindicato",
+   "confianza": 1.0,
+   "caja": [
+    450,
+    671,
+    520,
+    688
+   ],
+   "renglon": 31
+  },
+  {
+   "texto": "Unificado",
+   "confianza": 1.0,
+   "caja": [
+    546,
+    672,
+    618,
+    689
+   ],
+   "renglon": 31
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    646,
+    672,
+    669,
+    689
+   ],
+   "renglon": 31
+  },
+  {
+   "texto": "Trabajadores",
+   "confianza": 1.0,
+   "caja": [
+    448,
+    689,
+    552,
+    709
+   ],
+   "renglon": 32
+  },
+  {
+   "texto": "de Petróleo,",
+   "confianza": 0.9994,
+   "caja": [
+    558,
+    689,
+    669,
+    709
+   ],
+   "renglon": 32
+  },
+  {
+   "texto": "Se manifiestan en defensa de la",
+   "confianza": 0.9997,
+   "caja": [
+    840,
+    698,
+    1093,
+    720
+   ],
+   "renglon": 32
+  },
+  {
+   "texto": "257",
+   "confianza": 1.0,
+   "caja": [
+    122,
+    723,
+    154,
+    743
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "31/10/2025",
+   "confianza": 1.0,
+   "caja": [
+    193,
+    725,
+    277,
+    743
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "Marcha",
+   "confianza": 1.0,
+   "caja": [
+    338,
+    724,
+    398,
+    745
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "Energía,",
+   "confianza": 0.9771,
+   "caja": [
+    448,
+    707,
+    513,
+    728
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "Derivados y Afines de la región",
+   "confianza": 0.9998,
+   "caja": [
+    449,
+    726,
+    669,
+    746
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "Pariñas, Talara,",
+   "confianza": 0.9975,
+   "caja": [
+    694,
+    716,
+    812,
+    738
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "empresa estatal y se oponen a",
+   "confianza": 0.9999,
+   "caja": [
+    839,
+    718,
+    1094,
+    739
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "Grau",
+   "confianza": 1.0,
+   "caja": [
+    449,
+    745,
+    489,
+    763
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Piura",
+   "confianza": 1.0,
+   "caja": [
+    733,
+    736,
+    777,
+    755
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "supuesta",
+   "confianza": 0.9999,
+   "caja": [
+    841,
+    738,
+    911,
+    756
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "privatización",
+   "confianza": 0.9954,
+   "caja": [
+    945,
+    739,
+    1038,
+    757
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    1070,
+    739,
+    1093,
+    756
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Sindicato de",
+   "confianza": 0.9988,
+   "caja": [
+    449,
+    762,
+    559,
+    781
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "Construcción",
+   "confianza": 1.0,
+   "caja": [
+    569,
+    764,
+    669,
+    782
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "PetroPeru",
+   "confianza": 1.0,
+   "caja": [
+    840,
+    756,
+    916,
+    773
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "Civil de Talara",
+   "confianza": 0.9999,
+   "caja": [
+    449,
+    780,
+    556,
+    800
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "10.2 HECHOS DE VIOLENCIA CONTRA LA VIDA Y LA INTEGRIDAD PERSONAL",
+   "confianza": 0.9993,
+   "caja": [
+    115,
+    837,
+    929,
+    867
+   ],
+   "renglon": 37
+  },
+  {
+   "texto": "Durante el mes se registró dos personas fallecidas y 131 heridos.",
+   "confianza": 0.9999,
+   "caja": [
+    156,
+    892,
+    764,
+    918
+   ],
+   "renglon": 38
+  },
+  {
+   "texto": "Cuadro N° 21:",
+   "confianza": 0.9766,
+   "caja": [
+    530,
+    970,
+    658,
+    991
+   ],
+   "renglon": 39
+  },
+  {
+   "texto": "PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, OCTUBRE 2025",
+   "confianza": 0.9939,
+   "caja": [
+    258,
+    992,
+    928,
+    1020
+   ],
+   "renglon": 40
+  },
+  {
+   "texto": "(Número de muertos y heridos)",
+   "confianza": 1.0,
+   "caja": [
+    449,
+    1021,
+    737,
+    1046
+   ],
+   "renglon": 41
+  },
+  {
+   "texto": "Muertos",
+   "confianza": 1.0,
+   "caja": [
+    624,
+    1057,
+    704,
+    1078
+   ],
+   "renglon": 42
+  },
+  {
+   "texto": "Heridos",
+   "confianza": 1.0,
+   "caja": [
+    925,
+    1057,
+    998,
+    1079
+   ],
+   "renglon": 42
+  },
+  {
+   "texto": "Lugar-Caso",
+   "confianza": 0.9999,
+   "caja": [
+    237,
+    1080,
+    355,
+    1105
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 1.0,
+   "caja": [
+    740,
+    1090,
+    790,
+    1113
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 1.0,
+   "caja": [
+    1033,
+    1092,
+    1083,
+    1115
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "Total",
+   "confianza": 1.0,
+   "caja": [
+    539,
+    1102,
+    591,
+    1124
+   ],
+   "renglon": 44
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 1.0,
+   "caja": [
+    635,
+    1102,
+    695,
+    1124
+   ],
+   "renglon": 44
+  },
+  {
+   "texto": "Total",
+   "confianza": 1.0,
+   "caja": [
+    834,
+    1104,
+    887,
+    1126
+   ],
+   "renglon": 44
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 0.962,
+   "caja": [
+    924,
+    1103,
+    987,
+    1128
+   ],
+   "renglon": 44
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 1.0,
+   "caja": [
+    739,
+    1117,
+    790,
+    1139
+   ],
+   "renglon": 45
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 1.0,
+   "caja": [
+    1031,
+    1119,
+    1083,
+    1141
+   ],
+   "renglon": 45
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "caja": [
+    86,
+    1142,
+    149,
+    1164
+   ],
+   "renglon": 46
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    556,
+    1145,
+    573,
+    1165
+   ],
+   "renglon": 46
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    657,
+    1145,
+    674,
+    1166
+   ],
+   "renglon": 46
+  },
+  {
+   "texto": "131",
+   "confianza": 1.0,
+   "caja": [
+    842,
+    1147,
+    876,
+    1167
+   ],
+   "renglon": 46
+  },
+  {
+   "texto": "36",
+   "confianza": 1.0,
+   "caja": [
+    943,
+    1147,
+    969,
+    1168
+   ],
+   "renglon": 46
+  },
+  {
+   "texto": "95",
+   "confianza": 1.0,
+   "caja": [
+    1044,
+    1148,
+    1070,
+    1169
+   ],
+   "renglon": 46
+  },
+  {
+   "texto": "CASO: Crisis política (Nacional)",
+   "confianza": 0.9846,
+   "caja": [
+    86,
+    1170,
+    336,
+    1193
+   ],
+   "renglon": 47
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    556,
+    1172,
+    573,
+    1193
+   ],
+   "renglon": 47
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    657,
+    1173,
+    673,
+    1193
+   ],
+   "renglon": 47
+  },
+  {
+   "texto": "128",
+   "confianza": 1.0,
+   "caja": [
+    843,
+    1174,
+    876,
+    1193
+   ],
+   "renglon": 47
+  },
+  {
+   "texto": "34",
+   "confianza": 1.0,
+   "caja": [
+    944,
+    1174,
+    969,
+    1194
+   ],
+   "renglon": 47
+  },
+  {
+   "texto": "94",
+   "confianza": 1.0,
+   "caja": [
+    1044,
+    1174,
+    1069,
+    1194
+   ],
+   "renglon": 47
+  },
+  {
+   "texto": "CASO: Transportistas - seguridad (Lima",
+   "confianza": 0.9916,
+   "caja": [
+    85,
+    1194,
+    400,
+    1216
+   ],
+   "renglon": 48
+  },
+  {
+   "texto": "Metropolitana y Callao)",
+   "confianza": 0.9998,
+   "caja": [
+    87,
+    1219,
+    280,
+    1240
+   ],
+   "renglon": 49
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    852,
+    1213,
+    866,
+    1230
+   ],
+   "renglon": 49
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9993,
+   "caja": [
+    947,
+    1211,
+    964,
+    1232
+   ],
+   "renglon": 49
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    1049,
+    1213,
+    1063,
+    1230
+   ],
+   "renglon": 49
+  },
+  {
+   "texto": "CASO: Coasa - Limbani (Puno)",
+   "confianza": 0.9696,
+   "caja": [
+    84,
+    1244,
+    332,
+    1266
+   ],
+   "renglon": 50
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    556,
+    1247,
+    573,
+    1267
+   ],
+   "renglon": 50
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    657,
+    1247,
+    673,
+    1267
+   ],
+   "renglon": 50
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    851,
+    1248,
+    868,
+    1268
+   ],
+   "renglon": 50
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    946,
+    1248,
+    964,
+    1269
+   ],
+   "renglon": 50
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9988,
+   "caja": [
+    84,
+    1268,
+    343,
+    1287
+   ],
+   "renglon": 51
+  },
+  {
+   "texto": "Cuadro N° 22:",
+   "confianza": 0.9709,
+   "caja": [
+    528,
+    1346,
+    656,
+    1367
+   ],
+   "renglon": 52
+  },
+  {
+   "texto": "PERÚ: HERIDOS EN CONFLICTOS SOCIALES, OCTUBRE 2024-25",
+   "confianza": 0.9989,
+   "caja": [
+    312,
+    1369,
+    871,
+    1396
+   ],
+   "renglon": 53
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9776,
+   "caja": [
+    505,
+    1399,
+    678,
+    1425
+   ],
+   "renglon": 54
+  },
+  {
+   "texto": "2024",
+   "confianza": 1.0,
+   "caja": [
+    244,
+    1430,
+    295,
+    1452
+   ],
+   "renglon": 55
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "caja": [
+    659,
+    1432,
+    708,
+    1454
+   ],
+   "renglon": 55
+  },
+  {
+   "texto": "Oct",
+   "confianza": 1.0,
+   "caja": [
+    190,
+    1459,
+    229,
+    1481
+   ],
+   "renglon": 56
+  },
+  {
+   "texto": "Nov",
+   "confianza": 0.9999,
+   "caja": [
+    247,
+    1460,
+    293,
+    1481
+   ],
+   "renglon": 56
+  },
+  {
+   "texto": "Dic",
+   "confianza": 1.0,
+   "caja": [
+    314,
+    1459,
+    348,
+    1482
+   ],
+   "renglon": 56
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9999,
+   "caja": [
+    373,
+    1460,
+    413,
+    1482
+   ],
+   "renglon": 56
+  },
+  {
+   "texto": "Feb",
+   "confianza": 1.0,
+   "caja": [
+    438,
+    1460,
+    478,
+    1482
+   ],
+   "renglon": 56
+  },
+  {
+   "texto": "Mar",
+   "confianza": 1.0,
+   "caja": [
+    500,
+    1461,
+    544,
+    1483
+   ],
+   "renglon": 56
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "caja": [
+    566,
+    1460,
+    607,
+    1483
+   ],
+   "renglon": 56
+  },
+  {
+   "texto": "May",
+   "confianza": 1.0,
+   "caja": [
+    627,
+    1461,
+    675,
+    1486
+   ],
+   "renglon": 56
+  },
+  {
+   "texto": "Jun",
+   "confianza": 1.0,
+   "caja": [
+    695,
+    1462,
+    734,
+    1484
+   ],
+   "renglon": 56
+  },
+  {
+   "texto": "Jul",
+   "confianza": 1.0,
+   "caja": [
+    762,
+    1461,
+    796,
+    1484
+   ],
+   "renglon": 56
+  },
+  {
+   "texto": "Ago",
+   "confianza": 1.0,
+   "caja": [
+    822,
+    1462,
+    867,
+    1488
+   ],
+   "renglon": 56
+  },
+  {
+   "texto": "Set",
+   "confianza": 1.0,
+   "caja": [
+    890,
+    1463,
+    927,
+    1485
+   ],
+   "renglon": 56
+  },
+  {
+   "texto": "Oct",
+   "confianza": 1.0,
+   "caja": [
+    954,
+    1463,
+    992,
+    1485
+   ],
+   "renglon": 56
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    322,
+    1488,
+    339,
+    1510
+   ],
+   "renglon": 57
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    384,
+    1489,
+    402,
+    1510
+   ],
+   "renglon": 57
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    449,
+    1489,
+    467,
+    1511
+   ],
+   "renglon": 57
+  },
+  {
+   "texto": "21",
+   "confianza": 1.0,
+   "caja": [
+    570,
+    1488,
+    602,
+    1513
+   ],
+   "renglon": 57
+  },
+  {
+   "texto": "14",
+   "confianza": 1.0,
+   "caja": [
+    701,
+    1490,
+    729,
+    1512
+   ],
+   "renglon": 57
+  },
+  {
+   "texto": "23",
+   "confianza": 1.0,
+   "caja": [
+    765,
+    1490,
+    794,
+    1512
+   ],
+   "renglon": 57
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    835,
+    1491,
+    852,
+    1513
+   ],
+   "renglon": 57
+  },
+  {
+   "texto": "131",
+   "confianza": 1.0,
+   "caja": [
+    953,
+    1490,
+    992,
+    1513
+   ],
+   "renglon": 57
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+   "confianza": 0.9989,
+   "caja": [
+    181,
+    1519,
+    448,
+    1540
+   ],
+   "renglon": 58
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO",
+   "confianza": 0.9917,
+   "caja": [
+    130,
+    1581,
+    1057,
+    1610
+   ],
+   "renglon": 59
+  },
+  {
+   "texto": "115",
+   "confianza": 1.0,
+   "caja": [
+    1048,
+    1592,
+    1093,
+    1611
+   ],
+   "renglon": 59
+  }
+ ]
+}

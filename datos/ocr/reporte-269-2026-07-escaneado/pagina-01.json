@@ -1,0 +1,1680 @@
+{
+ "pdf": "reporte-269-2026-07-escaneado.pdf",
+ "pagina": 1,
+ "ancho_px": 1191,
+ "alto_px": 1684,
+ "fragmentos": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.º 269 - JULIO 2026",
+   "confianza": 0.9896,
+   "caja": [
+    625,
+    78,
+    1058,
+    107
+   ],
+   "renglon": 1
+  },
+  {
+   "texto": "A continuación, se presentan los conflictos de acuerdo con su ubicación geográfica:",
+   "confianza": 0.9917,
+   "caja": [
+    151,
+    135,
+    914,
+    171
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "Cuadro N° 3:",
+   "confianza": 0.973,
+   "caja": [
+    522,
+    194,
+    642,
+    221
+   ],
+   "renglon": 3
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIALES POR ESTADO, SEGÚN REGIÓN, JULIO 2026",
+   "confianza": 0.9977,
+   "caja": [
+    259,
+    216,
+    904,
+    250
+   ],
+   "renglon": 4
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9999,
+   "caja": [
+    497,
+    248,
+    670,
+    275
+   ],
+   "renglon": 5
+  },
+  {
+   "texto": "Región",
+   "confianza": 0.9999,
+   "caja": [
+    320,
+    285,
+    390,
+    314
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Total",
+   "confianza": 1.0,
+   "caja": [
+    538,
+    282,
+    592,
+    308
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "%",
+   "confianza": 0.9996,
+   "caja": [
+    665,
+    281,
+    688,
+    305
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Activo",
+   "confianza": 1.0,
+   "caja": [
+    762,
+    280,
+    826,
+    305
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "Latente",
+   "confianza": 1.0,
+   "caja": [
+    875,
+    279,
+    949,
+    301
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "caja": [
+    194,
+    316,
+    263,
+    346
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "191",
+   "confianza": 1.0,
+   "caja": [
+    545,
+    313,
+    587,
+    340
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "100.0%",
+   "confianza": 1.0,
+   "caja": [
+    640,
+    311,
+    712,
+    336
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "150",
+   "confianza": 1.0,
+   "caja": [
+    774,
+    309,
+    817,
+    336
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "41",
+   "confianza": 1.0,
+   "caja": [
+    897,
+    309,
+    929,
+    334
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "Loreto",
+   "confianza": 1.0,
+   "caja": [
+    196,
+    350,
+    262,
+    374
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "22",
+   "confianza": 1.0,
+   "caja": [
+    550,
+    345,
+    583,
+    369
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "11.5%",
+   "confianza": 1.0,
+   "caja": [
+    646,
+    343,
+    709,
+    367
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "15",
+   "confianza": 1.0,
+   "caja": [
+    780,
+    341,
+    812,
+    366
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "7",
+   "confianza": 1.0,
+   "caja": [
+    902,
+    340,
+    924,
+    364
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "Puno",
+   "confianza": 1.0,
+   "caja": [
+    196,
+    377,
+    251,
+    404
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "21",
+   "confianza": 1.0,
+   "caja": [
+    551,
+    373,
+    583,
+    398
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "11.0%",
+   "confianza": 1.0,
+   "caja": [
+    647,
+    371,
+    709,
+    396
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "19",
+   "confianza": 1.0,
+   "caja": [
+    781,
+    369,
+    811,
+    395
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    904,
+    369,
+    923,
+    393
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "Áncash",
+   "confianza": 0.9977,
+   "caja": [
+    196,
+    404,
+    271,
+    433
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "16",
+   "confianza": 1.0,
+   "caja": [
+    552,
+    402,
+    583,
+    428
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "8.4%",
+   "confianza": 1.0,
+   "caja": [
+    652,
+    400,
+    705,
+    426
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "12",
+   "confianza": 1.0,
+   "caja": [
+    781,
+    399,
+    811,
+    424
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    905,
+    399,
+    923,
+    421
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "Piura",
+   "confianza": 1.0,
+   "caja": [
+    197,
+    436,
+    251,
+    463
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "14",
+   "confianza": 1.0,
+   "caja": [
+    552,
+    432,
+    583,
+    457
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "7.3%",
+   "confianza": 1.0,
+   "caja": [
+    652,
+    429,
+    705,
+    455
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "14",
+   "confianza": 1.0,
+   "caja": [
+    781,
+    428,
+    812,
+    453
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9994,
+   "caja": [
+    904,
+    426,
+    924,
+    452
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "Cusco",
+   "confianza": 1.0,
+   "caja": [
+    198,
+    466,
+    259,
+    491
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "13",
+   "confianza": 1.0,
+   "caja": [
+    553,
+    461,
+    584,
+    486
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "6.8%",
+   "confianza": 1.0,
+   "caja": [
+    653,
+    459,
+    705,
+    485
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "11",
+   "confianza": 1.0,
+   "caja": [
+    782,
+    457,
+    813,
+    483
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    905,
+    457,
+    924,
+    481
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "Apurímac",
+   "confianza": 0.9971,
+   "caja": [
+    198,
+    494,
+    292,
+    522
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "12",
+   "confianza": 1.0,
+   "caja": [
+    553,
+    490,
+    584,
+    515
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "6.3%",
+   "confianza": 1.0,
+   "caja": [
+    654,
+    488,
+    706,
+    513
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "11",
+   "confianza": 1.0,
+   "caja": [
+    782,
+    487,
+    813,
+    512
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    905,
+    485,
+    926,
+    510
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "Multirregional",
+   "confianza": 1.0,
+   "caja": [
+    198,
+    523,
+    332,
+    550
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "11",
+   "confianza": 0.9999,
+   "caja": [
+    554,
+    519,
+    584,
+    545
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "5.8%",
+   "confianza": 1.0,
+   "caja": [
+    654,
+    518,
+    706,
+    544
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "8",
+   "confianza": 1.0,
+   "caja": [
+    787,
+    516,
+    809,
+    541
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    906,
+    516,
+    925,
+    540
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "Junín",
+   "confianza": 0.9937,
+   "caja": [
+    198,
+    554,
+    253,
+    580
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "10",
+   "confianza": 1.0,
+   "caja": [
+    554,
+    549,
+    585,
+    574
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "5.2%",
+   "confianza": 1.0,
+   "caja": [
+    655,
+    547,
+    706,
+    573
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "10",
+   "confianza": 1.0,
+   "caja": [
+    784,
+    546,
+    815,
+    571
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9997,
+   "caja": [
+    906,
+    544,
+    926,
+    570
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "Lima Metropolitana",
+   "confianza": 0.9999,
+   "caja": [
+    199,
+    581,
+    380,
+    610
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "9",
+   "confianza": 1.0,
+   "caja": [
+    559,
+    579,
+    580,
+    604
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "4.7%",
+   "confianza": 1.0,
+   "caja": [
+    655,
+    576,
+    707,
+    602
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    789,
+    576,
+    810,
+    600
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    907,
+    575,
+    926,
+    599
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "Huánuco",
+   "confianza": 0.9999,
+   "caja": [
+    200,
+    613,
+    287,
+    637
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "8",
+   "confianza": 1.0,
+   "caja": [
+    561,
+    610,
+    579,
+    632
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "4.2%",
+   "confianza": 1.0,
+   "caja": [
+    655,
+    606,
+    707,
+    632
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "8",
+   "confianza": 1.0,
+   "caja": [
+    791,
+    606,
+    810,
+    630
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9999,
+   "caja": [
+    906,
+    603,
+    927,
+    628
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "Moquegua",
+   "confianza": 0.9998,
+   "caja": [
+    200,
+    641,
+    304,
+    669
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    562,
+    638,
+    580,
+    660
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "3.1%",
+   "confianza": 1.0,
+   "caja": [
+    656,
+    634,
+    708,
+    660
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    791,
+    634,
+    810,
+    658
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    907,
+    632,
+    927,
+    657
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Amazonas",
+   "confianza": 1.0,
+   "caja": [
+    200,
+    669,
+    300,
+    696
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    562,
+    667,
+    581,
+    691
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "3.1%",
+   "confianza": 1.0,
+   "caja": [
+    654,
+    661,
+    709,
+    690
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    790,
+    663,
+    811,
+    687
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    907,
+    661,
+    928,
+    686
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "Lima Provincias",
+   "confianza": 0.9999,
+   "caja": [
+    201,
+    700,
+    345,
+    727
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    563,
+    698,
+    580,
+    721
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "3.1%",
+   "confianza": 1.0,
+   "caja": [
+    656,
+    694,
+    709,
+    720
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    792,
+    694,
+    811,
+    718
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "5",
+   "confianza": 1.0,
+   "caja": [
+    908,
+    691,
+    928,
+    717
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "Huancavelica",
+   "confianza": 1.0,
+   "caja": [
+    202,
+    731,
+    324,
+    755
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    563,
+    727,
+    582,
+    751
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "3.1%",
+   "confianza": 1.0,
+   "caja": [
+    657,
+    723,
+    709,
+    749
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    793,
+    724,
+    812,
+    748
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    909,
+    722,
+    928,
+    746
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "Pasco",
+   "confianza": 0.9999,
+   "caja": [
+    202,
+    760,
+    262,
+    785
+   ],
+   "renglon": 22
+  },
+  {
+   "texto": "5",
+   "confianza": 1.0,
+   "caja": [
+    562,
+    755,
+    582,
+    780
+   ],
+   "renglon": 22
+  },
+  {
+   "texto": "2.6%",
+   "confianza": 1.0,
+   "caja": [
+    655,
+    750,
+    711,
+    780
+   ],
+   "renglon": 22
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    792,
+    751,
+    812,
+    776
+   ],
+   "renglon": 22
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    907,
+    748,
+    930,
+    775
+   ],
+   "renglon": 22
+  },
+  {
+   "texto": "La Libertad",
+   "confianza": 1.0,
+   "caja": [
+    203,
+    788,
+    307,
+    813
+   ],
+   "renglon": 23
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    564,
+    785,
+    582,
+    807
+   ],
+   "renglon": 23
+  },
+  {
+   "texto": "2.1%",
+   "confianza": 1.0,
+   "caja": [
+    658,
+    781,
+    710,
+    807
+   ],
+   "renglon": 23
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    793,
+    781,
+    812,
+    805
+   ],
+   "renglon": 23
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    910,
+    780,
+    928,
+    802
+   ],
+   "renglon": 23
+  },
+  {
+   "texto": "Ayacucho",
+   "confianza": 1.0,
+   "caja": [
+    203,
+    817,
+    297,
+    845
+   ],
+   "renglon": 24
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    564,
+    814,
+    583,
+    838
+   ],
+   "renglon": 24
+  },
+  {
+   "texto": "2.1%",
+   "confianza": 1.0,
+   "caja": [
+    658,
+    810,
+    711,
+    836
+   ],
+   "renglon": 24
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    793,
+    810,
+    814,
+    834
+   ],
+   "renglon": 24
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9996,
+   "caja": [
+    909,
+    808,
+    930,
+    833
+   ],
+   "renglon": 24
+  },
+  {
+   "texto": "Ucayali",
+   "confianza": 0.9568,
+   "caja": [
+    203,
+    846,
+    278,
+    875
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    565,
+    844,
+    583,
+    866
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "2.1%",
+   "confianza": 1.0,
+   "caja": [
+    659,
+    840,
+    711,
+    866
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    794,
+    838,
+    814,
+    864
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    908,
+    836,
+    932,
+    863
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Tumbes",
+   "confianza": 1.0,
+   "caja": [
+    203,
+    876,
+    284,
+    904
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "caja": [
+    564,
+    873,
+    585,
+    898
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "2.1%",
+   "confianza": 1.0,
+   "caja": [
+    659,
+    870,
+    711,
+    896
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    795,
+    870,
+    814,
+    894
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    912,
+    869,
+    929,
+    892
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "Arequipa",
+   "confianza": 0.9999,
+   "caja": [
+    204,
+    904,
+    293,
+    936
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    564,
+    902,
+    585,
+    926
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "1.0%",
+   "confianza": 1.0,
+   "caja": [
+    660,
+    899,
+    712,
+    925
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    795,
+    900,
+    814,
+    923
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9997,
+   "caja": [
+    912,
+    898,
+    931,
+    921
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Cajamarca",
+   "confianza": 0.9998,
+   "caja": [
+    205,
+    935,
+    305,
+    963
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    566,
+    932,
+    584,
+    954
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "1.0%",
+   "confianza": 1.0,
+   "caja": [
+    660,
+    928,
+    712,
+    954
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    796,
+    928,
+    813,
+    951
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    912,
+    926,
+    931,
+    950
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "Nacional",
+   "confianza": 1.0,
+   "caja": [
+    205,
+    963,
+    291,
+    991
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    565,
+    960,
+    586,
+    985
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "1.0%",
+   "confianza": 1.0,
+   "caja": [
+    661,
+    957,
+    713,
+    983
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    796,
+    958,
+    814,
+    980
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    913,
+    956,
+    932,
+    980
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "San Martín",
+   "confianza": 0.9996,
+   "caja": [
+    206,
+    994,
+    310,
+    1018
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    566,
+    989,
+    586,
+    1015
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "1.0%",
+   "confianza": 1.0,
+   "caja": [
+    661,
+    987,
+    713,
+    1013
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    795,
+    986,
+    816,
+    1011
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9997,
+   "caja": [
+    913,
+    985,
+    932,
+    1009
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "Madre de Dios",
+   "confianza": 1.0,
+   "caja": [
+    206,
+    1021,
+    342,
+    1048
+   ],
+   "renglon": 31
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9679,
+   "caja": [
+    567,
+    1020,
+    585,
+    1042
+   ],
+   "renglon": 31
+  },
+  {
+   "texto": "0.5%",
+   "confianza": 1.0,
+   "caja": [
+    661,
+    1016,
+    713,
+    1042
+   ],
+   "renglon": 31
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    797,
+    1016,
+    816,
+    1040
+   ],
+   "renglon": 31
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9998,
+   "caja": [
+    912,
+    1014,
+    933,
+    1039
+   ],
+   "renglon": 31
+  },
+  {
+   "texto": "Ica",
+   "confianza": 0.9977,
+   "caja": [
+    206,
+    1053,
+    240,
+    1079
+   ],
+   "renglon": 32
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    568,
+    1050,
+    587,
+    1073
+   ],
+   "renglon": 32
+  },
+  {
+   "texto": "0.5%",
+   "confianza": 1.0,
+   "caja": [
+    661,
+    1047,
+    714,
+    1072
+   ],
+   "renglon": 32
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    796,
+    1046,
+    817,
+    1070
+   ],
+   "renglon": 32
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9996,
+   "caja": [
+    914,
+    1045,
+    933,
+    1068
+   ],
+   "renglon": 32
+  },
+  {
+   "texto": "Lambayeque",
+   "confianza": 1.0,
+   "caja": [
+    208,
+    1083,
+    326,
+    1108
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9996,
+   "caja": [
+    567,
+    1077,
+    587,
+    1103
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "0.0%",
+   "confianza": 1.0,
+   "caja": [
+    662,
+    1075,
+    714,
+    1101
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9992,
+   "caja": [
+    796,
+    1074,
+    817,
+    1099
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9997,
+   "caja": [
+    914,
+    1073,
+    933,
+    1097
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "Tacna",
+   "confianza": 1.0,
+   "caja": [
+    207,
+    1112,
+    269,
+    1137
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9997,
+   "caja": [
+    567,
+    1107,
+    588,
+    1131
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "0.0%",
+   "confianza": 1.0,
+   "caja": [
+    660,
+    1103,
+    716,
+    1132
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9991,
+   "caja": [
+    796,
+    1103,
+    817,
+    1128
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9997,
+   "caja": [
+    915,
+    1103,
+    933,
+    1125
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9986,
+   "caja": [
+    208,
+    1135,
+    465,
+    1159
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 35",
+   "confianza": 0.9977,
+   "caja": [
+    151,
+    1564,
+    1095,
+    1603
+   ],
+   "renglon": 36
+  }
+ ]
+}

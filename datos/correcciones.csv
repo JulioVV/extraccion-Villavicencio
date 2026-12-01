@@ -1,0 +1,5 @@
+mes,cuadro,fila,columna,valor,revisado_por,nota
+2025-08,muertos_en_conflictos_sociales,2024-09,valor,0,Julio Villavicencio,"En el PDF dice ""-""; el OCR leyó ""4"""
+2025-08,muertos_en_conflictos_sociales,2025-01,valor,0,Julio Villavicencio,"En el PDF dice ""-""; el OCR leyó ""a"""
+2025-09,muertos_y_o_heridos_en_conflictos_sociales,TOTAL,Heridos PNP/FFAA,0,Julio Villavicencio,"En el PDF dice ""-""; el OCR leyó ""1"". Solo Total y Civiles tienen 1"
+2025-10,heridos_en_conflictos_sociales,2025-09,valor,0,Julio Villavicencio,"Confirmado: en el PDF dice ""-"". El reporte de setiembre ponía 1 (caso Wampis); desde octubre la Defensoría lo deja en ""-"""

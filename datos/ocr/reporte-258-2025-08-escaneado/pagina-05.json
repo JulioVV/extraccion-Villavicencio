@@ -1,0 +1,866 @@
+{
+ "pdf": "reporte-258-2025-08-escaneado.pdf",
+ "pagina": 5,
+ "ancho_px": 1191,
+ "alto_px": 1684,
+ "fragmentos": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.º 258 - Agosto 2025",
+   "confianza": 0.9782,
+   "caja": [
+    617,
+    77,
+    1059,
+    106
+   ],
+   "renglon": 1
+  },
+  {
+   "texto": "10.2 HECHOS DE VIOLENCIA CONTRA LA VIDA Y LA INTEGRIDAD PERSONAL",
+   "confianza": 0.996,
+   "caja": [
+    112,
+    143,
+    915,
+    176
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "De acuerdo con el Sistema de Monitoreo de Conflictos Sociales (SiMco) en el mes se registró tres",
+   "confianza": 0.9915,
+   "caja": [
+    152,
+    192,
+    1058,
+    229
+   ],
+   "renglon": 3
+  },
+  {
+   "texto": "personas heridas.",
+   "confianza": 0.9941,
+   "caja": [
+    152,
+    227,
+    320,
+    254
+   ],
+   "renglon": 4
+  },
+  {
+   "texto": "Cuadro N° 21:",
+   "confianza": 0.9953,
+   "caja": [
+    522,
+    295,
+    651,
+    321
+   ],
+   "renglon": 5
+  },
+  {
+   "texto": "PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, JULIO 2025",
+   "confianza": 0.9953,
+   "caja": [
+    275,
+    320,
+    899,
+    351
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "(Número de muertos y heridos)",
+   "confianza": 0.998,
+   "caja": [
+    443,
+    348,
+    730,
+    376
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "Muertos",
+   "confianza": 1.0,
+   "caja": [
+    618,
+    383,
+    698,
+    404
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "Heridos",
+   "confianza": 1.0,
+   "caja": [
+    914,
+    377,
+    989,
+    402
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "Lugar-Caso",
+   "confianza": 0.9999,
+   "caja": [
+    234,
+    412,
+    355,
+    442
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "Total",
+   "confianza": 1.0,
+   "caja": [
+    533,
+    429,
+    589,
+    455
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 0.9637,
+   "caja": [
+    628,
+    426,
+    693,
+    455
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 1.0,
+   "caja": [
+    731,
+    413,
+    784,
+    439
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "Total",
+   "confianza": 1.0,
+   "caja": [
+    824,
+    424,
+    880,
+    450
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 1.0,
+   "caja": [
+    914,
+    423,
+    978,
+    449
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 1.0,
+   "caja": [
+    1021,
+    409,
+    1072,
+    435
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 1.0,
+   "caja": [
+    732,
+    440,
+    784,
+    463
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 1.0,
+   "caja": [
+    1021,
+    436,
+    1072,
+    459
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "caja": [
+    86,
+    477,
+    153,
+    501
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    842,
+    467,
+    863,
+    491
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    938,
+    467,
+    956,
+    488
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "Caso: Huaripampa - Antamina (ÁNCASH).",
+   "confianza": 0.9896,
+   "caja": [
+    87,
+    498,
+    423,
+    526
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    844,
+    494,
+    861,
+    514
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    939,
+    492,
+    956,
+    513
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9914,
+   "caja": [
+    87,
+    524,
+    344,
+    547
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "Cuadro N° 22:",
+   "confianza": 0.9447,
+   "caja": [
+    528,
+    602,
+    655,
+    623
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "PERÚ: HERIDOS EN CONFLICTOS SOCIALES, AGOSTO 2024-25",
+   "confianza": 0.9992,
+   "caja": [
+    319,
+    623,
+    863,
+    652
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9999,
+   "caja": [
+    506,
+    652,
+    677,
+    679
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "2024",
+   "confianza": 1.0,
+   "caja": [
+    327,
+    692,
+    377,
+    715
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "caja": [
+    722,
+    686,
+    772,
+    709
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "Ago",
+   "confianza": 1.0,
+   "caja": [
+    207,
+    723,
+    251,
+    751
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Set",
+   "confianza": 1.0,
+   "caja": [
+    272,
+    722,
+    310,
+    746
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Oct",
+   "confianza": 1.0,
+   "caja": [
+    333,
+    722,
+    373,
+    745
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Nov",
+   "confianza": 1.0,
+   "caja": [
+    392,
+    719,
+    439,
+    745
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Dic",
+   "confianza": 1.0,
+   "caja": [
+    459,
+    719,
+    496,
+    743
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9999,
+   "caja": [
+    517,
+    719,
+    558,
+    742
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Feb",
+   "confianza": 1.0,
+   "caja": [
+    577,
+    717,
+    618,
+    741
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Mar",
+   "confianza": 1.0,
+   "caja": [
+    634,
+    716,
+    681,
+    742
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "caja": [
+    697,
+    714,
+    740,
+    741
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "May",
+   "confianza": 1.0,
+   "caja": [
+    753,
+    715,
+    803,
+    742
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Jun",
+   "confianza": 1.0,
+   "caja": [
+    817,
+    713,
+    858,
+    740
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9997,
+   "caja": [
+    880,
+    713,
+    914,
+    738
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Ago",
+   "confianza": 1.0,
+   "caja": [
+    935,
+    712,
+    980,
+    739
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    468,
+    750,
+    486,
+    772
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    529,
+    749,
+    547,
+    771
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    588,
+    747,
+    610,
+    772
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "21",
+   "confianza": 1.0,
+   "caja": [
+    702,
+    745,
+    734,
+    770
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "14",
+   "confianza": 1.0,
+   "caja": [
+    823,
+    743,
+    854,
+    768
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "23",
+   "confianza": 1.0,
+   "caja": [
+    883,
+    742,
+    913,
+    767
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "3",
+   "confianza": 0.9999,
+   "caja": [
+    950,
+    743,
+    967,
+    764
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+   "confianza": 0.9894,
+   "caja": [
+    202,
+    779,
+    469,
+    803
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "Cuadro N° 23:",
+   "confianza": 0.9932,
+   "caja": [
+    530,
+    886,
+    660,
+    912
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "PERÚ: MUERTOS EN CONFLICTOS SOCIALES, AGOSTO 2024-25",
+   "confianza": 0.9965,
+   "caja": [
+    318,
+    910,
+    872,
+    939
+   ],
+   "renglon": 22
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 1.0,
+   "caja": [
+    510,
+    940,
+    682,
+    966
+   ],
+   "renglon": 23
+  },
+  {
+   "texto": "2024",
+   "confianza": 1.0,
+   "caja": [
+    330,
+    979,
+    380,
+    1002
+   ],
+   "renglon": 24
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "caja": [
+    723,
+    972,
+    775,
+    998
+   ],
+   "renglon": 24
+  },
+  {
+   "texto": "Ago",
+   "confianza": 1.0,
+   "caja": [
+    210,
+    1010,
+    256,
+    1038
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Set",
+   "confianza": 1.0,
+   "caja": [
+    275,
+    1010,
+    313,
+    1034
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Oct",
+   "confianza": 1.0,
+   "caja": [
+    336,
+    1009,
+    375,
+    1033
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Nov",
+   "confianza": 1.0,
+   "caja": [
+    394,
+    1008,
+    440,
+    1031
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Dic",
+   "confianza": 1.0,
+   "caja": [
+    459,
+    1007,
+    496,
+    1031
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9999,
+   "caja": [
+    517,
+    1006,
+    559,
+    1030
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Feb",
+   "confianza": 1.0,
+   "caja": [
+    578,
+    1005,
+    619,
+    1029
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Mar",
+   "confianza": 1.0,
+   "caja": [
+    636,
+    1003,
+    683,
+    1029
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "caja": [
+    699,
+    1003,
+    740,
+    1027
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "May",
+   "confianza": 1.0,
+   "caja": [
+    755,
+    1002,
+    806,
+    1029
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Jun",
+   "confianza": 1.0,
+   "caja": [
+    821,
+    1002,
+    859,
+    1026
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9998,
+   "caja": [
+    884,
+    1000,
+    917,
+    1025
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Ago",
+   "confianza": 1.0,
+   "caja": [
+    940,
+    1000,
+    984,
+    1027
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    225,
+    1041,
+    242,
+    1062
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "4",
+   "confianza": 0.2579,
+   "caja": [
+    290,
+    1046,
+    303,
+    1059
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "a",
+   "confianza": 0.2099,
+   "caja": [
+    534,
+    1044,
+    548,
+    1056
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "-",
+   "confianza": 0.7822,
+   "caja": [
+    595,
+    1042,
+    609,
+    1054
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "-",
+   "confianza": 0.6436,
+   "caja": [
+    779,
+    1042,
+    789,
+    1051
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "-",
+   "confianza": 0.9024,
+   "caja": [
+    838,
+    1038,
+    851,
+    1051
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    892,
+    1031,
+    911,
+    1054
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO",
+   "confianza": 0.9949,
+   "caja": [
+    205,
+    1067,
+    467,
+    1090
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 107",
+   "confianza": 0.9947,
+   "caja": [
+    149,
+    1567,
+    1104,
+    1604
+   ],
+   "renglon": 28
+  }
+ ]
+}

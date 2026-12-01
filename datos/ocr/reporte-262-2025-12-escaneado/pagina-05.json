@@ -1,0 +1,1449 @@
+{
+ "pdf": "reporte-262-2025-12-escaneado.pdf",
+ "pagina": 5,
+ "ancho_px": 1191,
+ "alto_px": 1684,
+ "fragmentos": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.º 262 - Diciembre 2025",
+   "confianza": 0.9887,
+   "caja": [
+    616,
+    81,
+    1078,
+    106
+   ],
+   "renglon": 1
+  },
+  {
+   "texto": "No",
+   "confianza": 0.7398,
+   "caja": [
+    136,
+    134,
+    156,
+    152
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "Fecha",
+   "confianza": 1.0,
+   "caja": [
+    218,
+    134,
+    267,
+    153
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "Medida",
+   "confianza": 1.0,
+   "caja": [
+    346,
+    132,
+    405,
+    156
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "Actores",
+   "confianza": 1.0,
+   "caja": [
+    534,
+    137,
+    594,
+    158
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "Lugar",
+   "confianza": 1.0,
+   "caja": [
+    735,
+    139,
+    783,
+    161
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "Demanda",
+   "confianza": 1.0,
+   "caja": [
+    935,
+    140,
+    1006,
+    161
+   ],
+   "renglon": 2
+  },
+  {
+   "texto": "Trabajadores Municipales",
+   "confianza": 1.0,
+   "caja": [
+    454,
+    156,
+    673,
+    181
+   ],
+   "renglon": 3
+  },
+  {
+   "texto": "responsabilidad",
+   "confianza": 1.0,
+   "caja": [
+    844,
+    161,
+    974,
+    181
+   ],
+   "renglon": 3
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    1070,
+    163,
+    1096,
+    184
+   ],
+   "renglon": 3
+  },
+  {
+   "texto": "de Chulucanas, población",
+   "confianza": 0.9972,
+   "caja": [
+    454,
+    178,
+    672,
+    201
+   ],
+   "renglon": 4
+  },
+  {
+   "texto": "proporcionar agua potable a",
+   "confianza": 0.9921,
+   "caja": [
+    843,
+    183,
+    1096,
+    206
+   ],
+   "renglon": 4
+  },
+  {
+   "texto": "local",
+   "confianza": 0.9984,
+   "caja": [
+    453,
+    198,
+    498,
+    219
+   ],
+   "renglon": 5
+  },
+  {
+   "texto": "otra",
+   "confianza": 1.0,
+   "caja": [
+    843,
+    203,
+    913,
+    223
+   ],
+   "renglon": 5
+  },
+  {
+   "texto": "entidad.",
+   "confianza": 1.0,
+   "caja": [
+    909,
+    205,
+    981,
+    222
+   ],
+   "renglon": 5
+  },
+  {
+   "texto": "Asimismo,",
+   "confianza": 0.9995,
+   "caja": [
+    972,
+    205,
+    1094,
+    224
+   ],
+   "renglon": 5
+  },
+  {
+   "texto": "demandan más horas de",
+   "confianza": 0.9944,
+   "caja": [
+    843,
+    221,
+    1095,
+    245
+   ],
+   "renglon": 6
+  },
+  {
+   "texto": "abastecimiento de agua, tarifas",
+   "confianza": 0.9998,
+   "caja": [
+    843,
+    242,
+    1095,
+    266
+   ],
+   "renglon": 7
+  },
+  {
+   "texto": "justas y el cese de los cortes",
+   "confianza": 0.9943,
+   "caja": [
+    841,
+    263,
+    1094,
+    285
+   ],
+   "renglon": 8
+  },
+  {
+   "texto": "del servicio",
+   "confianza": 0.9927,
+   "caja": [
+    842,
+    282,
+    938,
+    305
+   ],
+   "renglon": 9
+  },
+  {
+   "texto": "Paro de 48",
+   "confianza": 1.0,
+   "caja": [
+    328,
+    310,
+    420,
+    331
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "Obreros",
+   "confianza": 1.0,
+   "caja": [
+    454,
+    301,
+    524,
+    322
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    574,
+    302,
+    602,
+    323
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "la",
+   "confianza": 0.9999,
+   "caja": [
+    652,
+    304,
+    672,
+    323
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "Pomalca,",
+   "confianza": 0.9997,
+   "caja": [
+    716,
+    303,
+    797,
+    327
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "Exigen a la Municipalidad",
+   "confianza": 0.9846,
+   "caja": [
+    841,
+    303,
+    1094,
+    328
+   ],
+   "renglon": 10
+  },
+  {
+   "texto": "241",
+   "confianza": 1.0,
+   "caja": [
+    128,
+    319,
+    161,
+    341
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "30/12/2025",
+   "confianza": 1.0,
+   "caja": [
+    194,
+    319,
+    288,
+    340
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "hrs.",
+   "confianza": 1.0,
+   "caja": [
+    354,
+    330,
+    391,
+    352
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "Municipalidad Distrital de",
+   "confianza": 1.0,
+   "caja": [
+    453,
+    321,
+    672,
+    344
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "Chiclayo,",
+   "confianza": 0.9988,
+   "caja": [
+    716,
+    321,
+    797,
+    348
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "Distrital de Pomalca el pago de",
+   "confianza": 0.9993,
+   "caja": [
+    842,
+    324,
+    1094,
+    349
+   ],
+   "renglon": 11
+  },
+  {
+   "texto": "Pomalca",
+   "confianza": 0.9999,
+   "caja": [
+    454,
+    344,
+    527,
+    361
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "Lambayeque",
+   "confianza": 1.0,
+   "caja": [
+    701,
+    342,
+    812,
+    368
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "sus gratificaciones",
+   "confianza": 0.9999,
+   "caja": [
+    841,
+    344,
+    993,
+    367
+   ],
+   "renglon": 12
+  },
+  {
+   "texto": "Sindicato Unificado de",
+   "confianza": 0.9976,
+   "caja": [
+    453,
+    363,
+    672,
+    386
+   ],
+   "renglon": 13
+  },
+  {
+   "texto": "242",
+   "confianza": 1.0,
+   "caja": [
+    127,
+    391,
+    160,
+    411
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "31/12/2025",
+   "confianza": 1.0,
+   "caja": [
+    194,
+    391,
+    288,
+    412
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "Marcha",
+   "confianza": 1.0,
+   "caja": [
+    339,
+    389,
+    406,
+    416
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "Trabajadores de Petróleo,",
+   "confianza": 0.9993,
+   "caja": [
+    453,
+    384,
+    671,
+    407
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "Pariñas, Talara,",
+   "confianza": 0.9863,
+   "caja": [
+    690,
+    385,
+    820,
+    408
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "Exigen al Estado peruano",
+   "confianza": 0.972,
+   "caja": [
+    842,
+    377,
+    1093,
+    400
+   ],
+   "renglon": 14
+  },
+  {
+   "texto": "Energía, Derivados",
+   "confianza": 0.9847,
+   "caja": [
+    452,
+    403,
+    637,
+    429
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "Piura",
+   "confianza": 1.0,
+   "caja": [
+    731,
+    407,
+    782,
+    429
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "garantizar la no privatización de",
+   "confianza": 0.9976,
+   "caja": [
+    841,
+    399,
+    1093,
+    421
+   ],
+   "renglon": 15
+  },
+  {
+   "texto": "afines, población local",
+   "confianza": 0.9991,
+   "caja": [
+    452,
+    425,
+    633,
+    447
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "Petroperú",
+   "confianza": 0.9974,
+   "caja": [
+    842,
+    419,
+    925,
+    440
+   ],
+   "renglon": 16
+  },
+  {
+   "texto": "Proveedores de Centro de",
+   "confianza": 1.0,
+   "caja": [
+    452,
+    446,
+    670,
+    469
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "Cajamarca,",
+   "confianza": 0.9998,
+   "caja": [
+    707,
+    457,
+    804,
+    483
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "Exigen a la entidad la entrega",
+   "confianza": 0.9998,
+   "caja": [
+    841,
+    449,
+    1093,
+    474
+   ],
+   "renglon": 17
+  },
+  {
+   "texto": "243",
+   "confianza": 1.0,
+   "caja": [
+    127,
+    475,
+    160,
+    494
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "31/12/2025",
+   "confianza": 1.0,
+   "caja": [
+    193,
+    474,
+    287,
+    494
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Plantón",
+   "confianza": 0.9999,
+   "caja": [
+    339,
+    475,
+    406,
+    496
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Operaciones",
+   "confianza": 1.0,
+   "caja": [
+    452,
+    466,
+    558,
+    489
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "caja": [
+    645,
+    469,
+    672,
+    490
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Cajamarca,",
+   "confianza": 0.9998,
+   "caja": [
+    706,
+    477,
+    804,
+    504
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "de documentación para gestión",
+   "confianza": 1.0,
+   "caja": [
+    841,
+    470,
+    1093,
+    494
+   ],
+   "renglon": 18
+  },
+  {
+   "texto": "Emergencia Regional de",
+   "confianza": 0.9983,
+   "caja": [
+    451,
+    485,
+    672,
+    511
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "Cajamarca",
+   "confianza": 0.9999,
+   "caja": [
+    708,
+    498,
+    803,
+    524
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "de pago de los bienes y",
+   "confianza": 0.9959,
+   "caja": [
+    841,
+    489,
+    1093,
+    515
+   ],
+   "renglon": 19
+  },
+  {
+   "texto": "Cajamarca",
+   "confianza": 1.0,
+   "caja": [
+    452,
+    509,
+    543,
+    530
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "servicios brindados",
+   "confianza": 1.0,
+   "caja": [
+    841,
+    513,
+    998,
+    533
+   ],
+   "renglon": 20
+  },
+  {
+   "texto": "9.2 HECHOS DE VIOLENCIA CONTRA LA VIDA Y LA INTEGRIDAD PERSONAL",
+   "confianza": 0.9998,
+   "caja": [
+    119,
+    598,
+    913,
+    631
+   ],
+   "renglon": 21
+  },
+  {
+   "texto": "Durante el mes no se registró personas fallecidas ni heridas.",
+   "confianza": 0.9987,
+   "caja": [
+    161,
+    652,
+    718,
+    680
+   ],
+   "renglon": 22
+  },
+  {
+   "texto": "Cuadro N° 21:",
+   "confianza": 0.9735,
+   "caja": [
+    531,
+    729,
+    659,
+    753
+   ],
+   "renglon": 23
+  },
+  {
+   "texto": "PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, DICIEMBRE 2025",
+   "confianza": 0.9973,
+   "caja": [
+    254,
+    752,
+    934,
+    783
+   ],
+   "renglon": 24
+  },
+  {
+   "texto": "(Número de muertos y heridos)",
+   "confianza": 0.9971,
+   "caja": [
+    451,
+    782,
+    738,
+    808
+   ],
+   "renglon": 25
+  },
+  {
+   "texto": "Muertos",
+   "confianza": 1.0,
+   "caja": [
+    623,
+    816,
+    705,
+    840
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "Heridos",
+   "confianza": 1.0,
+   "caja": [
+    923,
+    820,
+    997,
+    842
+   ],
+   "renglon": 26
+  },
+  {
+   "texto": "Lugar-Caso",
+   "confianza": 0.9998,
+   "caja": [
+    240,
+    840,
+    357,
+    865
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 1.0,
+   "caja": [
+    738,
+    851,
+    791,
+    877
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 1.0,
+   "caja": [
+    1030,
+    853,
+    1081,
+    879
+   ],
+   "renglon": 27
+  },
+  {
+   "texto": "Total",
+   "confianza": 1.0,
+   "caja": [
+    540,
+    863,
+    592,
+    886
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 1.0,
+   "caja": [
+    636,
+    863,
+    697,
+    888
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "Total",
+   "confianza": 1.0,
+   "caja": [
+    831,
+    863,
+    888,
+    890
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 1.0,
+   "caja": [
+    922,
+    864,
+    986,
+    892
+   ],
+   "renglon": 28
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 1.0,
+   "caja": [
+    737,
+    876,
+    789,
+    902
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 1.0,
+   "caja": [
+    1029,
+    879,
+    1081,
+    905
+   ],
+   "renglon": 29
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "caja": [
+    89,
+    899,
+    154,
+    923
+   ],
+   "renglon": 30
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9895,
+   "caja": [
+    89,
+    951,
+    345,
+    970
+   ],
+   "renglon": 31
+  },
+  {
+   "texto": "Cuadro N° 22:",
+   "confianza": 0.9897,
+   "caja": [
+    529,
+    1036,
+    656,
+    1056
+   ],
+   "renglon": 32
+  },
+  {
+   "texto": "PERÚ: HERIDOS EN CONFLICTOS SOCIALES, DICIEMBRE 2024-25",
+   "confianza": 0.9978,
+   "caja": [
+    307,
+    1057,
+    877,
+    1087
+   ],
+   "renglon": 33
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 1.0,
+   "caja": [
+    506,
+    1087,
+    678,
+    1113
+   ],
+   "renglon": 34
+  },
+  {
+   "texto": "2024",
+   "confianza": 1.0,
+   "caja": [
+    190,
+    1120,
+    240,
+    1143
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "caja": [
+    602,
+    1124,
+    651,
+    1147
+   ],
+   "renglon": 35
+  },
+  {
+   "texto": "Dic",
+   "confianza": 1.0,
+   "caja": [
+    198,
+    1150,
+    233,
+    1174
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9999,
+   "caja": [
+    260,
+    1149,
+    302,
+    1175
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "Feb",
+   "confianza": 1.0,
+   "caja": [
+    324,
+    1151,
+    364,
+    1175
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "Mar",
+   "confianza": 1.0,
+   "caja": [
+    385,
+    1152,
+    430,
+    1175
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "caja": [
+    450,
+    1152,
+    490,
+    1176
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "May",
+   "confianza": 1.0,
+   "caja": [
+    507,
+    1150,
+    557,
+    1180
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "Jun",
+   "confianza": 1.0,
+   "caja": [
+    575,
+    1154,
+    614,
+    1178
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9999,
+   "caja": [
+    642,
+    1153,
+    675,
+    1178
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "Ago",
+   "confianza": 1.0,
+   "caja": [
+    699,
+    1154,
+    743,
+    1182
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "Set",
+   "confianza": 1.0,
+   "caja": [
+    765,
+    1155,
+    803,
+    1179
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "Oct",
+   "confianza": 1.0,
+   "caja": [
+    828,
+    1156,
+    867,
+    1179
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "Nov",
+   "confianza": 1.0,
+   "caja": [
+    887,
+    1157,
+    931,
+    1180
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "Dic",
+   "confianza": 1.0,
+   "caja": [
+    955,
+    1157,
+    990,
+    1181
+   ],
+   "renglon": 36
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    206,
+    1181,
+    224,
+    1201
+   ],
+   "renglon": 37
+  },
+  {
+   "texto": "6",
+   "confianza": 1.0,
+   "caja": [
+    273,
+    1181,
+    291,
+    1201
+   ],
+   "renglon": 37
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    335,
+    1182,
+    353,
+    1203
+   ],
+   "renglon": 37
+  },
+  {
+   "texto": "21",
+   "confianza": 1.0,
+   "caja": [
+    452,
+    1179,
+    486,
+    1206
+   ],
+   "renglon": 37
+  },
+  {
+   "texto": "14",
+   "confianza": 1.0,
+   "caja": [
+    579,
+    1183,
+    612,
+    1206
+   ],
+   "renglon": 37
+  },
+  {
+   "texto": "23",
+   "confianza": 1.0,
+   "caja": [
+    643,
+    1183,
+    674,
+    1207
+   ],
+   "renglon": 37
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "caja": [
+    711,
+    1186,
+    729,
+    1207
+   ],
+   "renglon": 37
+  },
+  {
+   "texto": "131",
+   "confianza": 1.0,
+   "caja": [
+    826,
+    1186,
+    866,
+    1208
+   ],
+   "renglon": 37
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    900,
+    1187,
+    918,
+    1208
+   ],
+   "renglon": 37
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+   "confianza": 0.9982,
+   "caja": [
+    183,
+    1210,
+    448,
+    1232
+   ],
+   "renglon": 38
+  },
+  {
+   "texto": "Cuadro N° 23:",
+   "confianza": 0.9935,
+   "caja": [
+    526,
+    1298,
+    655,
+    1321
+   ],
+   "renglon": 39
+  },
+  {
+   "texto": "PERÚ: MUERTOS EN CONFLICTOS SOCIALES, DICIEMBRE 2024-25",
+   "confianza": 0.9987,
+   "caja": [
+    299,
+    1321,
+    881,
+    1349
+   ],
+   "renglon": 40
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 1.0,
+   "caja": [
+    503,
+    1349,
+    676,
+    1376
+   ],
+   "renglon": 41
+  },
+  {
+   "texto": "2024",
+   "confianza": 1.0,
+   "caja": [
+    186,
+    1383,
+    236,
+    1406
+   ],
+   "renglon": 42
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "caja": [
+    598,
+    1387,
+    647,
+    1410
+   ],
+   "renglon": 42
+  },
+  {
+   "texto": "Dic",
+   "confianza": 1.0,
+   "caja": [
+    194,
+    1413,
+    230,
+    1437
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9999,
+   "caja": [
+    256,
+    1414,
+    296,
+    1437
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "Feb",
+   "confianza": 1.0,
+   "caja": [
+    319,
+    1414,
+    359,
+    1437
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "Mar",
+   "confianza": 1.0,
+   "caja": [
+    379,
+    1415,
+    424,
+    1438
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "caja": [
+    445,
+    1415,
+    486,
+    1439
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "May",
+   "confianza": 1.0,
+   "caja": [
+    502,
+    1415,
+    552,
+    1442
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "Jun",
+   "confianza": 1.0,
+   "caja": [
+    569,
+    1417,
+    609,
+    1440
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9999,
+   "caja": [
+    637,
+    1416,
+    670,
+    1441
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "Ago",
+   "confianza": 1.0,
+   "caja": [
+    695,
+    1417,
+    739,
+    1444
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "Set",
+   "confianza": 1.0,
+   "caja": [
+    761,
+    1418,
+    799,
+    1442
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "Oct",
+   "confianza": 1.0,
+   "caja": [
+    823,
+    1419,
+    863,
+    1442
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "Nov",
+   "confianza": 1.0,
+   "caja": [
+    884,
+    1419,
+    927,
+    1443
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "Dic",
+   "confianza": 1.0,
+   "caja": [
+    952,
+    1419,
+    987,
+    1443
+   ],
+   "renglon": 43
+  },
+  {
+   "texto": "1",
+   "confianza": 1.0,
+   "caja": [
+    645,
+    1447,
+    663,
+    1468
+   ],
+   "renglon": 44
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "caja": [
+    833,
+    1448,
+    851,
+    1470
+   ],
+   "renglon": 44
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "caja": [
+    896,
+    1448,
+    915,
+    1472
+   ],
+   "renglon": 44
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+   "confianza": 0.9936,
+   "caja": [
+    181,
+    1473,
+    447,
+    1495
+   ],
+   "renglon": 45
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 114",
+   "confianza": 0.9795,
+   "caja": [
+    130,
+    1573,
+    1088,
+    1608
+   ],
+   "renglon": 46
+  }
+ ]
+}
