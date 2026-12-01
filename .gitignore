@@ -1,0 +1,23 @@
+# PDFs
+*.pdf
+*.PDF
+
+# Audios
+*.mp3
+*.m4a
+*.wav
+*.ogg
+*.flac
+*.aac
+*.opus
+*.wma
+*.m4a.mp4
+
+# Entorno de Python
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
