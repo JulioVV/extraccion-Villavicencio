@@ -17,6 +17,9 @@
 # (con derechos de autor). Se regeneran con scripts/transcribir_audios.py.
 datos/transcripciones/
 
+# Archivos temporales de Word y PowerPoint mientras están abiertos
+~$*
+
 # Entorno de Python
 .venv/
 venv/
